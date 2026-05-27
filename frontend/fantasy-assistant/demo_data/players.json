@@ -1,0 +1,4186 @@
+[
+  {
+    "id":504120,
+    "team":"Panthers",
+    "projectedFantasyPoints":67.3905894943,
+    "fantasyPoints":64.5,
+    "position":"Halfback",
+    "name":"Nathan Cleary"
+  },
+  {
+    "id":502490,
+    "team":"Sharks",
+    "projectedFantasyPoints":64.4390917984,
+    "fantasyPoints":60.9333333333,
+    "position":"Halfback",
+    "name":"Nicholas Hynes"
+  },
+  {
+    "id":504300,
+    "team":"Broncos",
+    "projectedFantasyPoints":59.917580753,
+    "fantasyPoints":60.6428571429,
+    "position":"Prop",
+    "name":"Payne Haas"
+  },
+  {
+    "id":500534,
+    "team":"Panthers",
+    "projectedFantasyPoints":59.7805370471,
+    "fantasyPoints":64.8181818182,
+    "position":"Lock",
+    "name":"Isaah Yeo"
+  },
+  {
+    "id":500663,
+    "team":"Roosters",
+    "projectedFantasyPoints":59.6516981431,
+    "fantasyPoints":55.2272727273,
+    "position":"Fullback",
+    "name":"James Tedesco"
+  },
+  {
+    "id":503340,
+    "team":"Panthers",
+    "projectedFantasyPoints":58.5130145698,
+    "fantasyPoints":54.7647058824,
+    "position":"Fullback",
+    "name":"Dylan Edwards"
+  },
+  {
+    "id":509397,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":56.0961605138,
+    "fantasyPoints":53.0909090909,
+    "position":"Five-Eighth",
+    "name":"Matt Burton"
+  },
+  {
+    "id":500024,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":55.7544930122,
+    "fantasyPoints":53.3181818182,
+    "position":"Halfback",
+    "name":"Daly Cherry-Evans"
+  },
+  {
+    "id":504870,
+    "team":"Knights",
+    "projectedFantasyPoints":55.4678371837,
+    "fantasyPoints":54.0,
+    "position":"Fullback",
+    "name":"Kalyn Ponga"
+  },
+  {
+    "id":507648,
+    "team":"Eels",
+    "projectedFantasyPoints":55.0533194582,
+    "fantasyPoints":55.6666666667,
+    "position":"Lock",
+    "name":"J'maine Hopgood"
+  },
+  {
+    "id":500826,
+    "team":"Storm",
+    "projectedFantasyPoints":54.9898871603,
+    "fantasyPoints":60.4,
+    "position":"Halfback",
+    "name":"Jahrome Hughes"
+  },
+  {
+    "id":500705,
+    "team":"Warriors",
+    "projectedFantasyPoints":54.9713385397,
+    "fantasyPoints":52.0625,
+    "position":"Halfback",
+    "name":"Shaun Johnson"
+  },
+  {
+    "id":501175,
+    "team":"Raiders",
+    "projectedFantasyPoints":54.8080232022,
+    "fantasyPoints":52.7857142857,
+    "position":"Halfback",
+    "name":"Jamal Fogarty"
+  },
+  {
+    "id":504174,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":54.390283921,
+    "fantasyPoints":51.8333333333,
+    "position":"2nd Row",
+    "name":"Keaon Koloamatangi"
+  },
+  {
+    "id":506482,
+    "team":"Titans",
+    "projectedFantasyPoints":54.2781538054,
+    "fantasyPoints":58.75,
+    "position":"Interchange",
+    "name":"David Fifita"
+  },
+  {
+    "id":506603,
+    "team":"Broncos",
+    "projectedFantasyPoints":53.880799596,
+    "fantasyPoints":57.3636363636,
+    "position":"Lock",
+    "name":"Patrick Carrigan"
+  },
+  {
+    "id":500202,
+    "team":"Knights",
+    "projectedFantasyPoints":53.8402629697,
+    "fantasyPoints":48.125,
+    "position":"Halfback",
+    "name":"Jackson Hastings"
+  },
+  {
+    "id":502502,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":53.7009009241,
+    "fantasyPoints":59.9090909091,
+    "position":"Fullback",
+    "name":"Latrell Mitchell"
+  },
+  {
+    "id":504074,
+    "team":"Raiders",
+    "projectedFantasyPoints":53.6708356816,
+    "fantasyPoints":53.4090909091,
+    "position":"2nd Row",
+    "name":"Hudson Young"
+  },
+  {
+    "id":501505,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":53.3444936527,
+    "fantasyPoints":52.6666666667,
+    "position":"Fullback",
+    "name":"Tom Trbojevic"
+  },
+  {
+    "id":500449,
+    "team":"Warriors",
+    "projectedFantasyPoints":53.1820347615,
+    "fantasyPoints":57.8260869565,
+    "position":"Prop",
+    "name":"Addin Fonua-Blake"
+  },
+  {
+    "id":500086,
+    "team":"Broncos",
+    "projectedFantasyPoints":53.0759268224,
+    "fantasyPoints":46.4615384615,
+    "position":"Halfback",
+    "name":"Adam Reynolds"
+  },
+  {
+    "id":504176,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":53.0391590285,
+    "fantasyPoints":55.4285714286,
+    "position":"Lock",
+    "name":"Cameron Murray"
+  },
+  {
+    "id":100001622,
+    "team":"Titans",
+    "projectedFantasyPoints":52.9436998211,
+    "fantasyPoints":54.0666666667,
+    "position":"Fullback",
+    "name":"Jayden Campbell"
+  },
+  {
+    "id":504304,
+    "team":"Dragons",
+    "projectedFantasyPoints":52.5624363616,
+    "fantasyPoints":50.5714285714,
+    "position":"Winger",
+    "name":"Zac Lomax"
+  },
+  {
+    "id":501600,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":51.7168790904,
+    "fantasyPoints":56.7391304348,
+    "position":"Hooker",
+    "name":"Damien Cook"
+  },
+  {
+    "id":500845,
+    "team":"Cowboys",
+    "projectedFantasyPoints":51.6020136469,
+    "fantasyPoints":48.8636363636,
+    "position":"Centre",
+    "name":"Valentine Holmes"
+  },
+  {
+    "id":510216,
+    "team":"Broncos",
+    "projectedFantasyPoints":51.4285368126,
+    "fantasyPoints":50.0714285714,
+    "position":"Fullback",
+    "name":"Reece Walsh"
+  },
+  {
+    "id":100002172,
+    "team":"Dolphins",
+    "projectedFantasyPoints":51.4277988215,
+    "fantasyPoints":52.0,
+    "position":"Interchange",
+    "name":"Max Plath"
+  },
+  {
+    "id":100004843,
+    "team":"Roosters",
+    "projectedFantasyPoints":51.0309175847,
+    "fantasyPoints":42.9047619048,
+    "position":"Halfback",
+    "name":"Sam Walker"
+  },
+  {
+    "id":500109,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":51.0284233994,
+    "fantasyPoints":44.3181818182,
+    "position":"Hooker",
+    "name":"Apisai Koroisau"
+  },
+  {
+    "id":505582,
+    "team":"Knights",
+    "projectedFantasyPoints":50.5957176835,
+    "fantasyPoints":50.3,
+    "position":"2nd Row",
+    "name":"Dylan Lucas"
+  },
+  {
+    "id":508033,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":50.2209711853,
+    "fantasyPoints":50.3157894737,
+    "position":"2nd Row",
+    "name":"Haumole Olakau'atu"
+  },
+  {
+    "id":506314,
+    "team":"Titans",
+    "projectedFantasyPoints":50.096463712,
+    "fantasyPoints":49.5454545455,
+    "position":"2nd Row",
+    "name":"Beau Fermor"
+  },
+  {
+    "id":504098,
+    "team":"Storm",
+    "projectedFantasyPoints":49.8936652631,
+    "fantasyPoints":39.7058823529,
+    "position":"Fullback",
+    "name":"Ryan Papenhuyzen"
+  },
+  {
+    "id":500441,
+    "team":"Dolphins",
+    "projectedFantasyPoints":49.8613794795,
+    "fantasyPoints":52.4666666667,
+    "position":"2nd Row",
+    "name":"Euan Aitken"
+  },
+  {
+    "id":503240,
+    "team":"Roosters",
+    "projectedFantasyPoints":49.3283568083,
+    "fantasyPoints":54.6,
+    "position":"Interchange",
+    "name":"Angus Crichton"
+  },
+  {
+    "id":504374,
+    "team":"Cowboys",
+    "projectedFantasyPoints":49.2366981186,
+    "fantasyPoints":49.9047619048,
+    "position":"Lock",
+    "name":"Reuben Cotter"
+  },
+  {
+    "id":505460,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":48.9999058796,
+    "fantasyPoints":49.6666666667,
+    "position":"Hooker",
+    "name":"Reed Mahoney"
+  },
+  {
+    "id":100004606,
+    "team":"Knights",
+    "projectedFantasyPoints":48.5638649132,
+    "fantasyPoints":46.2,
+    "position":"Fullback",
+    "name":"David Armstrong"
+  },
+  {
+    "id":505628,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":48.4346133964,
+    "fantasyPoints":44.9166666667,
+    "position":"Prop",
+    "name":"Stefano Utoikamanu"
+  },
+  {
+    "id":503449,
+    "team":"Dragons",
+    "projectedFantasyPoints":48.1716002698,
+    "fantasyPoints":53.0454545455,
+    "position":"Hooker",
+    "name":"Jacob Liddle"
+  },
+  {
+    "id":500555,
+    "team":"Raiders",
+    "projectedFantasyPoints":48.1214697437,
+    "fantasyPoints":53.7083333333,
+    "position":"Prop",
+    "name":"Joseph Tapine"
+  },
+  {
+    "id":500180,
+    "team":"Sharks",
+    "projectedFantasyPoints":47.9629287176,
+    "fantasyPoints":52.4347826087,
+    "position":"Lock",
+    "name":"Cameron McInnes"
+  },
+  {
+    "id":500485,
+    "team":"Eels",
+    "projectedFantasyPoints":47.9533142262,
+    "fantasyPoints":48.5,
+    "position":"Halfback",
+    "name":"Mitchell Moses"
+  },
+  {
+    "id":504087,
+    "team":"Cowboys",
+    "projectedFantasyPoints":47.8588715412,
+    "fantasyPoints":49.0,
+    "position":"Fullback",
+    "name":"Scott Drinkwater"
+  },
+  {
+    "id":500043,
+    "team":"Knights",
+    "projectedFantasyPoints":47.7043039082,
+    "fantasyPoints":51.7619047619,
+    "position":"Centre",
+    "name":"Dane Gagai"
+  },
+  {
+    "id":100007336,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":47.5851758375,
+    "fantasyPoints":51.8571428571,
+    "position":"Five-Eighth",
+    "name":"Lachlan Galvin"
+  },
+  {
+    "id":510553,
+    "team":"Storm",
+    "projectedFantasyPoints":47.2846665496,
+    "fantasyPoints":52.2272727273,
+    "position":"2nd Row",
+    "name":"Eliesa Katoa"
+  },
+  {
+    "id":501267,
+    "team":"Warriors",
+    "projectedFantasyPoints":47.2078546377,
+    "fantasyPoints":53.3043478261,
+    "position":"Prop",
+    "name":"Mitchell Barnett"
+  },
+  {
+    "id":505904,
+    "team":"Storm",
+    "projectedFantasyPoints":47.099438042,
+    "fantasyPoints":53.8,
+    "position":"Hooker",
+    "name":"Harry Grant"
+  },
+  {
+    "id":500594,
+    "team":"Warriors",
+    "projectedFantasyPoints":46.9565435242,
+    "fantasyPoints":50.2857142857,
+    "position":"Lock",
+    "name":"Tohu Harris"
+  },
+  {
+    "id":505626,
+    "team":"Eels",
+    "projectedFantasyPoints":46.8671737884,
+    "fantasyPoints":48.7083333333,
+    "position":"Five-Eighth",
+    "name":"Dylan Brown"
+  },
+  {
+    "id":500729,
+    "team":"Eels",
+    "projectedFantasyPoints":46.5024836165,
+    "fantasyPoints":42.5714285714,
+    "position":"Fullback",
+    "name":"Clinton Gutherson"
+  },
+  {
+    "id":500149,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":46.3948167235,
+    "fantasyPoints":45.4545454545,
+    "position":"2nd Row",
+    "name":"Jai Arrow"
+  },
+  {
+    "id":100001936,
+    "team":"Dolphins",
+    "projectedFantasyPoints":46.2189445948,
+    "fantasyPoints":44.25,
+    "position":"Fullback",
+    "name":"Hamiso Tabuai-Fidow"
+  },
+  {
+    "id":503528,
+    "team":"Dragons",
+    "projectedFantasyPoints":46.0974213811,
+    "fantasyPoints":49.7727272727,
+    "position":"2nd Row",
+    "name":"Jaydn Su'a"
+  },
+  {
+    "id":500257,
+    "team":"Dragons",
+    "projectedFantasyPoints":45.9922826034,
+    "fantasyPoints":50.9545454545,
+    "position":"Halfback",
+    "name":"Ben Hunt"
+  },
+  {
+    "id":503443,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":45.9443672449,
+    "fantasyPoints":43.6818181818,
+    "position":"Centre",
+    "name":"Reuben Garrick"
+  },
+  {
+    "id":504397,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":45.7305020947,
+    "fantasyPoints":49.1666666667,
+    "position":"Prop",
+    "name":"Max King"
+  },
+  {
+    "id":508009,
+    "team":"Broncos",
+    "projectedFantasyPoints":45.7231776492,
+    "fantasyPoints":37.2857142857,
+    "position":"Centre",
+    "name":"Kotoni Staggs"
+  },
+  {
+    "id":100006251,
+    "team":"Sharks",
+    "projectedFantasyPoints":45.6271690181,
+    "fantasyPoints":42.0,
+    "position":"Fullback",
+    "name":"Liam Ison"
+  },
+  {
+    "id":500751,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":45.5717170044,
+    "fantasyPoints":44.7272727273,
+    "position":"Lock",
+    "name":"Jake Trbojevic"
+  },
+  {
+    "id":503944,
+    "team":"Cowboys",
+    "projectedFantasyPoints":45.4336723708,
+    "fantasyPoints":48.9523809524,
+    "position":"Hooker",
+    "name":"Reece Robson"
+  },
+  {
+    "id":502214,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":45.2718327435,
+    "fantasyPoints":44.6666666667,
+    "position":"2nd Row",
+    "name":"John Bateman"
+  },
+  {
+    "id":505423,
+    "team":"Warriors",
+    "projectedFantasyPoints":45.248344149,
+    "fantasyPoints":45.3157894737,
+    "position":"2nd Row",
+    "name":"Jackson Ford"
+  },
+  {
+    "id":500619,
+    "team":"Dragons",
+    "projectedFantasyPoints":44.9868127212,
+    "fantasyPoints":47.9166666667,
+    "position":"Prop",
+    "name":"Jack De Belin"
+  },
+  {
+    "id":505410,
+    "team":"Panthers",
+    "projectedFantasyPoints":44.6989968251,
+    "fantasyPoints":47.7142857143,
+    "position":"Winger",
+    "name":"Brian To'o"
+  },
+  {
+    "id":503639,
+    "team":"Roosters",
+    "projectedFantasyPoints":44.6563245096,
+    "fantasyPoints":47.8,
+    "position":"Interchange",
+    "name":"Nat Butcher"
+  },
+  {
+    "id":500128,
+    "team":"Knights",
+    "projectedFantasyPoints":44.5520849914,
+    "fantasyPoints":46.2272727273,
+    "position":"Lock",
+    "name":"Adam Elliott"
+  },
+  {
+    "id":505537,
+    "team":"Storm",
+    "projectedFantasyPoints":44.5495950168,
+    "fantasyPoints":41.1904761905,
+    "position":"Centre",
+    "name":"Nick Meaney"
+  },
+  {
+    "id":500406,
+    "team":"Broncos",
+    "projectedFantasyPoints":44.3897074931,
+    "fantasyPoints":46.75,
+    "position":"Interchange",
+    "name":"Corey Jensen"
+  },
+  {
+    "id":504296,
+    "team":"Warriors",
+    "projectedFantasyPoints":44.3061433613,
+    "fantasyPoints":33.0,
+    "position":"Five-Eighth",
+    "name":"Luke Metcalf"
+  },
+  {
+    "id":504321,
+    "team":"Sharks",
+    "projectedFantasyPoints":44.1247883863,
+    "fantasyPoints":38.2941176471,
+    "position":"Five-Eighth",
+    "name":"Braydon Trindall"
+  },
+  {
+    "id":504121,
+    "team":"Panthers",
+    "projectedFantasyPoints":44.0222913654,
+    "fantasyPoints":44.1428571429,
+    "position":"Five-Eighth",
+    "name":"Jarome Luai"
+  },
+  {
+    "id":100006482,
+    "team":"Knights",
+    "projectedFantasyPoints":44.0049236492,
+    "fantasyPoints":41.1818181818,
+    "position":"Fullback",
+    "name":"Fletcher Sharpe"
+  },
+  {
+    "id":505976,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":43.8804969332,
+    "fantasyPoints":46.5625,
+    "position":"2nd Row",
+    "name":"Isaiah Papali'i"
+  },
+  {
+    "id":501459,
+    "team":"Storm",
+    "projectedFantasyPoints":43.7992280456,
+    "fantasyPoints":44.1428571429,
+    "position":"Five-Eighth",
+    "name":"Cameron Munster"
+  },
+  {
+    "id":100008071,
+    "team":"Roosters",
+    "projectedFantasyPoints":43.7940230851,
+    "fantasyPoints":43.5263157895,
+    "position":"Winger",
+    "name":"Dominic Young"
+  },
+  {
+    "id":100001560,
+    "team":"Storm",
+    "projectedFantasyPoints":43.6976923533,
+    "fantasyPoints":44.7826086957,
+    "position":"Lock",
+    "name":"Trent Loiero"
+  },
+  {
+    "id":507062,
+    "team":"Sharks",
+    "projectedFantasyPoints":43.6453814561,
+    "fantasyPoints":52.0,
+    "position":"2nd Row",
+    "name":"Briton Nikora"
+  },
+  {
+    "id":505555,
+    "team":"Panthers",
+    "projectedFantasyPoints":43.4347304889,
+    "fantasyPoints":44.75,
+    "position":"Interchange",
+    "name":"Lindsay Smith"
+  },
+  {
+    "id":100006166,
+    "team":"Raiders",
+    "projectedFantasyPoints":43.3499429831,
+    "fantasyPoints":45.0416666667,
+    "position":"Lock",
+    "name":"Morgan Smithies"
+  },
+  {
+    "id":500083,
+    "team":"Warriors",
+    "projectedFantasyPoints":43.328861694,
+    "fantasyPoints":42.5789473684,
+    "position":"Interchange",
+    "name":"Dylan Walker"
+  },
+  {
+    "id":500622,
+    "team":"Knights",
+    "projectedFantasyPoints":43.3194656083,
+    "fantasyPoints":44.1111111111,
+    "position":"2nd Row",
+    "name":"Tyson Frizell"
+  },
+  {
+    "id":504712,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":43.3134305205,
+    "fantasyPoints":44.9130434783,
+    "position":"Interchange",
+    "name":"Josh Curran"
+  },
+  {
+    "id":502014,
+    "team":"Dolphins",
+    "projectedFantasyPoints":43.3078153611,
+    "fantasyPoints":38.1666666667,
+    "position":"Winger",
+    "name":"Jamayne Isaako"
+  },
+  {
+    "id":508606,
+    "team":"Eels",
+    "projectedFantasyPoints":43.1073713797,
+    "fantasyPoints":41.75,
+    "position":"Winger",
+    "name":"Maika Sivo"
+  },
+  {
+    "id":502580,
+    "team":"Panthers",
+    "projectedFantasyPoints":43.0354768438,
+    "fantasyPoints":44.85,
+    "position":"Prop",
+    "name":"James Fisher-Harris"
+  },
+  {
+    "id":507615,
+    "team":"Sharks",
+    "projectedFantasyPoints":42.7313954773,
+    "fantasyPoints":44.75,
+    "position":"2nd Row",
+    "name":"Teig Wilton"
+  },
+  {
+    "id":504274,
+    "team":"Sharks",
+    "projectedFantasyPoints":42.7312734922,
+    "fantasyPoints":43.3333333333,
+    "position":"Hooker",
+    "name":"Blayke Brailey"
+  },
+  {
+    "id":503922,
+    "team":"Sharks",
+    "projectedFantasyPoints":42.6943151385,
+    "fantasyPoints":36.7619047619,
+    "position":"Winger",
+    "name":"Sione Katoa"
+  },
+  {
+    "id":100007650,
+    "team":"Broncos",
+    "projectedFantasyPoints":42.6495252422,
+    "fantasyPoints":36.2380952381,
+    "position":"Winger",
+    "name":"Deine Mariner"
+  },
+  {
+    "id":507878,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":42.4932114535,
+    "fantasyPoints":48.8888888889,
+    "position":"2nd Row",
+    "name":"Jacob Preston"
+  },
+  {
+    "id":100008107,
+    "team":"Knights",
+    "projectedFantasyPoints":42.4326734359,
+    "fantasyPoints":44.5714285714,
+    "position":"Interchange",
+    "name":"Kai Pearce-Paul"
+  },
+  {
+    "id":100007572,
+    "team":"Knights",
+    "projectedFantasyPoints":42.4225748596,
+    "fantasyPoints":41.5,
+    "position":"Prop",
+    "name":"Leo Thompson"
+  },
+  {
+    "id":503524,
+    "team":"Titans",
+    "projectedFantasyPoints":42.2645007766,
+    "fantasyPoints":44.125,
+    "position":"Interchange",
+    "name":"Jaimin Jolliffe"
+  },
+  {
+    "id":100004133,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":42.2597152471,
+    "fantasyPoints":48.0416666667,
+    "position":"Centre",
+    "name":"Jacob Kiraz"
+  },
+  {
+    "id":506086,
+    "team":"Sharks",
+    "projectedFantasyPoints":42.2282932011,
+    "fantasyPoints":41.5,
+    "position":"Winger",
+    "name":"Ronaldo Mulitalo"
+  },
+  {
+    "id":500907,
+    "team":"Eels",
+    "projectedFantasyPoints":42.0719585308,
+    "fantasyPoints":42.5,
+    "position":"Interchange",
+    "name":"Ryan Matterson"
+  },
+  {
+    "id":508300,
+    "team":"Dolphins",
+    "projectedFantasyPoints":42.0570307279,
+    "fantasyPoints":55.0,
+    "position":"Centre",
+    "name":"Herbie Farnworth"
+  },
+  {
+    "id":100004188,
+    "team":"Dragons",
+    "projectedFantasyPoints":41.8932192899,
+    "fantasyPoints":35.0,
+    "position":"Winger",
+    "name":"Sione Finau"
+  },
+  {
+    "id":100006109,
+    "team":"Cowboys",
+    "projectedFantasyPoints":41.8533417893,
+    "fantasyPoints":43.6666666667,
+    "position":"2nd Row",
+    "name":"Jeremiah Nanai"
+  },
+  {
+    "id":508065,
+    "team":"Roosters",
+    "projectedFantasyPoints":41.7932841372,
+    "fantasyPoints":50.1666666667,
+    "position":"Interchange",
+    "name":"Terrell May"
+  },
+  {
+    "id":506278,
+    "team":"Titans",
+    "projectedFantasyPoints":41.6231074061,
+    "fantasyPoints":40.35,
+    "position":"Prop",
+    "name":"Moeaki Fotuaika"
+  },
+  {
+    "id":500346,
+    "team":"Dragons",
+    "projectedFantasyPoints":41.4491765619,
+    "fantasyPoints":46.2083333333,
+    "position":"Lock",
+    "name":"Tom Eisenhuth"
+  },
+  {
+    "id":505985,
+    "team":"Raiders",
+    "projectedFantasyPoints":41.4166347821,
+    "fantasyPoints":43.625,
+    "position":"2nd Row",
+    "name":"Zac Hosking"
+  },
+  {
+    "id":506018,
+    "team":"Raiders",
+    "projectedFantasyPoints":41.4123842899,
+    "fantasyPoints":40.6,
+    "position":"Interchange",
+    "name":"Corey Horsburgh"
+  },
+  {
+    "id":100001736,
+    "team":"Broncos",
+    "projectedFantasyPoints":41.0947641604,
+    "fantasyPoints":40.2727272727,
+    "position":"2nd Row",
+    "name":"Jordan Riki"
+  },
+  {
+    "id":501183,
+    "team":"Cowboys",
+    "projectedFantasyPoints":41.0560533402,
+    "fantasyPoints":36.35,
+    "position":"Halfback",
+    "name":"Chad Townsend"
+  },
+  {
+    "id":503920,
+    "team":"Roosters",
+    "projectedFantasyPoints":40.9137030273,
+    "fantasyPoints":44.7619047619,
+    "position":"Lock",
+    "name":"Victor Radley"
+  },
+  {
+    "id":510577,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":40.805735746,
+    "fantasyPoints":40.1304347826,
+    "position":"Interchange",
+    "name":"Samuela Fainu"
+  },
+  {
+    "id":500282,
+    "team":"Cowboys",
+    "projectedFantasyPoints":40.7882572274,
+    "fantasyPoints":39.2608695652,
+    "position":"Winger",
+    "name":"Kyle Feldt"
+  },
+  {
+    "id":500093,
+    "team":"Roosters",
+    "projectedFantasyPoints":40.7798376609,
+    "fantasyPoints":39.0,
+    "position":"Five-Eighth",
+    "name":"Luke Keary"
+  },
+  {
+    "id":100001349,
+    "team":"Titans",
+    "projectedFantasyPoints":40.7743473028,
+    "fantasyPoints":43.2083333333,
+    "position":"Hooker",
+    "name":"Chris Randall"
+  },
+  {
+    "id":502134,
+    "team":"Raiders",
+    "projectedFantasyPoints":40.6843601774,
+    "fantasyPoints":44.5,
+    "position":"2nd Row",
+    "name":"Elliott Whitehead"
+  },
+  {
+    "id":502571,
+    "team":"Roosters",
+    "projectedFantasyPoints":40.6652166573,
+    "fantasyPoints":46.45,
+    "position":"Centre",
+    "name":"Joseph Manu"
+  },
+  {
+    "id":502511,
+    "team":"Dolphins",
+    "projectedFantasyPoints":40.6596138941,
+    "fantasyPoints":44.3529411765,
+    "position":"Hooker",
+    "name":"Jeremy Marshall-King"
+  },
+  {
+    "id":500992,
+    "team":"Warriors",
+    "projectedFantasyPoints":40.6312158346,
+    "fantasyPoints":39.6111111111,
+    "position":"2nd Row",
+    "name":"Kurt Capewell"
+  },
+  {
+    "id":500023,
+    "team":"Titans",
+    "projectedFantasyPoints":40.5800108294,
+    "fantasyPoints":38.0952380952,
+    "position":"Five-Eighth",
+    "name":"Kieran Foran"
+  },
+  {
+    "id":502072,
+    "team":"Sharks",
+    "projectedFantasyPoints":40.5642596463,
+    "fantasyPoints":43.7826086957,
+    "position":"Centre",
+    "name":"Jesse Ramien"
+  },
+  {
+    "id":100004042,
+    "team":"Panthers",
+    "projectedFantasyPoints":40.5576463318,
+    "fantasyPoints":37.8461538462,
+    "position":"Centre",
+    "name":"Paul Alamoti"
+  },
+  {
+    "id":507680,
+    "team":"Storm",
+    "projectedFantasyPoints":40.4242760797,
+    "fantasyPoints":38.625,
+    "position":"Interchange",
+    "name":"Tyran Wishart"
+  },
+  {
+    "id":505633,
+    "team":"Panthers",
+    "projectedFantasyPoints":40.3954892736,
+    "fantasyPoints":33.0,
+    "position":"Hooker",
+    "name":"Luke Sommerton"
+  },
+  {
+    "id":500002,
+    "team":"Roosters",
+    "projectedFantasyPoints":40.3469060104,
+    "fantasyPoints":40.619047619,
+    "position":"Winger",
+    "name":"Daniel Tupou"
+  },
+  {
+    "id":500852,
+    "team":"Panthers",
+    "projectedFantasyPoints":40.3408953838,
+    "fantasyPoints":37.7333333333,
+    "position":"2nd Row",
+    "name":"Scott Sorensen"
+  },
+  {
+    "id":505414,
+    "team":"Panthers",
+    "projectedFantasyPoints":40.3370514268,
+    "fantasyPoints":38.2380952381,
+    "position":"Hooker",
+    "name":"Mitch Kenny"
+  },
+  {
+    "id":504123,
+    "team":"Warriors",
+    "projectedFantasyPoints":40.3076550705,
+    "fantasyPoints":41.4,
+    "position":"Hooker",
+    "name":"Wayde Egan"
+  },
+  {
+    "id":503327,
+    "team":"Roosters",
+    "projectedFantasyPoints":40.2965366999,
+    "fantasyPoints":47.1578947368,
+    "position":"Replacement",
+    "name":"Connor Watson"
+  },
+  {
+    "id":504315,
+    "team":"Dolphins",
+    "projectedFantasyPoints":40.2475211688,
+    "fantasyPoints":48.25,
+    "position":"Prop",
+    "name":"Thomas Flegler"
+  },
+  {
+    "id":505918,
+    "team":"Titans",
+    "projectedFantasyPoints":40.1118923157,
+    "fantasyPoints":40.0,
+    "position":"Winger",
+    "name":"Phillip Sami"
+  },
+  {
+    "id":508479,
+    "team":"Knights",
+    "projectedFantasyPoints":40.0689861384,
+    "fantasyPoints":37.6153846154,
+    "position":"Five-Eighth",
+    "name":"Tyson Gamble"
+  },
+  {
+    "id":100006258,
+    "team":"Dolphins",
+    "projectedFantasyPoints":39.9398016435,
+    "fantasyPoints":41.2727272727,
+    "position":"Halfback",
+    "name":"Isaiya Katoa"
+  },
+  {
+    "id":507949,
+    "team":"Dolphins",
+    "projectedFantasyPoints":39.402220409,
+    "fantasyPoints":37.5555555556,
+    "position":"2nd Row",
+    "name":"Connelly Lemuelu"
+  },
+  {
+    "id":501247,
+    "team":"Storm",
+    "projectedFantasyPoints":39.371389141,
+    "fantasyPoints":38.1739130435,
+    "position":"Prop",
+    "name":"Josh King"
+  },
+  {
+    "id":500498,
+    "team":"Eels",
+    "projectedFantasyPoints":39.367851609,
+    "fantasyPoints":40.0833333333,
+    "position":"Prop",
+    "name":"Reagan Campbell-Gillard"
+  },
+  {
+    "id":100011328,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":39.1355929682,
+    "fantasyPoints":31.0,
+    "position":"Winger",
+    "name":"Jonathan Sua"
+  },
+  {
+    "id":502016,
+    "team":"Knights",
+    "projectedFantasyPoints":39.0946665509,
+    "fantasyPoints":38.3181818182,
+    "position":"Interchange",
+    "name":"Jayden Brailey"
+  },
+  {
+    "id":100006865,
+    "team":"Titans",
+    "projectedFantasyPoints":39.0194818341,
+    "fantasyPoints":30.0,
+    "position":"Five-Eighth",
+    "name":"Tom Weaver"
+  },
+  {
+    "id":501559,
+    "team":"Warriors",
+    "projectedFantasyPoints":38.9591478253,
+    "fantasyPoints":44.3529411765,
+    "position":"Fullback",
+    "name":"Charnze Nicoll-Klokstad"
+  },
+  {
+    "id":509524,
+    "team":"Storm",
+    "projectedFantasyPoints":38.8745182924,
+    "fantasyPoints":29.3333333333,
+    "position":"Five-Eighth",
+    "name":"Jonah Pezet"
+  },
+  {
+    "id":501293,
+    "team":"Warriors",
+    "projectedFantasyPoints":38.8243956201,
+    "fantasyPoints":43.125,
+    "position":"Five-Eighth",
+    "name":"Te Maire Martin"
+  },
+  {
+    "id":506513,
+    "team":"Titans",
+    "projectedFantasyPoints":38.7453064698,
+    "fantasyPoints":38.0,
+    "position":"Prop",
+    "name":"Tino Fa'asuamaleaui"
+  },
+  {
+    "id":506682,
+    "team":"Knights",
+    "projectedFantasyPoints":38.7070889311,
+    "fantasyPoints":43.4705882353,
+    "position":"Centre",
+    "name":"Bradman Best"
+  },
+  {
+    "id":506424,
+    "team":"Cowboys",
+    "projectedFantasyPoints":38.6696556298,
+    "fantasyPoints":43.4545454545,
+    "position":"Five-Eighth",
+    "name":"Tom Dearden"
+  },
+  {
+    "id":100007929,
+    "team":"Panthers",
+    "projectedFantasyPoints":38.5307940258,
+    "fantasyPoints":40.7142857143,
+    "position":"Interchange",
+    "name":"Liam Henry"
+  },
+  {
+    "id":506082,
+    "team":"Eels",
+    "projectedFantasyPoints":38.5156022231,
+    "fantasyPoints":36.0,
+    "position":"Winger",
+    "name":"Lorenzo Mulitalo"
+  },
+  {
+    "id":500646,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":38.4360258279,
+    "fantasyPoints":40.75,
+    "position":"Five-Eighth",
+    "name":"Luke Brooks"
+  },
+  {
+    "id":100010109,
+    "team":"Titans",
+    "projectedFantasyPoints":38.4247679451,
+    "fantasyPoints":36.3181818182,
+    "position":"2nd Row",
+    "name":"Klese Haas"
+  },
+  {
+    "id":500532,
+    "team":"Warriors",
+    "projectedFantasyPoints":38.3973433835,
+    "fantasyPoints":35.7727272727,
+    "position":"Winger",
+    "name":"Dallin Watene-Zelezniak"
+  },
+  {
+    "id":502532,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":38.350768539,
+    "fantasyPoints":39.6111111111,
+    "position":"Interchange",
+    "name":"Alex Twal"
+  },
+  {
+    "id":500330,
+    "team":"Raiders",
+    "projectedFantasyPoints":38.315906366,
+    "fantasyPoints":33.7222222222,
+    "position":"Fullback",
+    "name":"Jordan Rapana"
+  },
+  {
+    "id":100018452,
+    "team":"Roosters",
+    "projectedFantasyPoints":38.2844131133,
+    "fantasyPoints":43.0,
+    "position":"Winger",
+    "name":"Mark Nawaqanitawase"
+  },
+  {
+    "id":500005,
+    "team":"Warriors",
+    "projectedFantasyPoints":38.2743867045,
+    "fantasyPoints":36.2105263158,
+    "position":"Centre",
+    "name":"Roger Tuivasa-Sheck"
+  },
+  {
+    "id":507925,
+    "team":"Dragons",
+    "projectedFantasyPoints":38.1878150335,
+    "fantasyPoints":30.0,
+    "position":"Winger",
+    "name":"Mathew Feagai"
+  },
+  {
+    "id":509455,
+    "team":"Panthers",
+    "projectedFantasyPoints":38.1369292974,
+    "fantasyPoints":33.652173913,
+    "position":"Winger",
+    "name":"Sunia Turuva"
+  },
+  {
+    "id":510238,
+    "team":"Sharks",
+    "projectedFantasyPoints":38.0037093653,
+    "fantasyPoints":40.8636363636,
+    "position":"Interchange",
+    "name":"Thomas Hazelton"
+  },
+  {
+    "id":509757,
+    "team":"Raiders",
+    "projectedFantasyPoints":37.9136624204,
+    "fantasyPoints":38.2083333333,
+    "position":"Centre",
+    "name":"Matthew Timoko"
+  },
+  {
+    "id":502363,
+    "team":"Sharks",
+    "projectedFantasyPoints":37.8578492198,
+    "fantasyPoints":37.8636363636,
+    "position":"Interchange",
+    "name":"Jack Williams"
+  },
+  {
+    "id":500611,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":37.6916663215,
+    "fantasyPoints":38.619047619,
+    "position":"Five-Eighth",
+    "name":"Cody Walker"
+  },
+  {
+    "id":506040,
+    "team":"Cowboys",
+    "projectedFantasyPoints":37.6678061223,
+    "fantasyPoints":45.25,
+    "position":"Winger",
+    "name":"Braidon Burns"
+  },
+  {
+    "id":500459,
+    "team":"Dragons",
+    "projectedFantasyPoints":37.5853475831,
+    "fantasyPoints":41.9444444444,
+    "position":"Interchange",
+    "name":"Luciano Leilua"
+  },
+  {
+    "id":504301,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":37.5831611411,
+    "fantasyPoints":34.3157894737,
+    "position":"Lock",
+    "name":"Jaeman Salmon"
+  },
+  {
+    "id":500140,
+    "team":"Eels",
+    "projectedFantasyPoints":37.5611198678,
+    "fantasyPoints":39.1666666667,
+    "position":"2nd Row",
+    "name":"Shaun Lane"
+  },
+  {
+    "id":100009209,
+    "team":"Titans",
+    "projectedFantasyPoints":37.5507366635,
+    "fantasyPoints":47.9375,
+    "position":"Fullback",
+    "name":"Keano Kini"
+  },
+  {
+    "id":100001946,
+    "team":"Cowboys",
+    "projectedFantasyPoints":37.530950471,
+    "fantasyPoints":40.7647058824,
+    "position":"2nd Row",
+    "name":"Heilum Luki"
+  },
+  {
+    "id":504125,
+    "team":"Panthers",
+    "projectedFantasyPoints":37.5285157563,
+    "fantasyPoints":37.1052631579,
+    "position":"2nd Row",
+    "name":"Liam Martin"
+  },
+  {
+    "id":504325,
+    "team":"Knights",
+    "projectedFantasyPoints":37.2938769268,
+    "fantasyPoints":35.9047619048,
+    "position":"Winger",
+    "name":"Greg Marzhew"
+  },
+  {
+    "id":501271,
+    "team":"Panthers",
+    "projectedFantasyPoints":37.1828473561,
+    "fantasyPoints":41.0,
+    "position":"2nd Row",
+    "name":"Luke Garner"
+  },
+  {
+    "id":500267,
+    "team":"Eels",
+    "projectedFantasyPoints":37.1191760241,
+    "fantasyPoints":36.5833333333,
+    "position":"Prop",
+    "name":"Joe Ofahengaue"
+  },
+  {
+    "id":509438,
+    "team":"Roosters",
+    "projectedFantasyPoints":37.066028464,
+    "fantasyPoints":34.5,
+    "position":"Centre",
+    "name":"Joseph-Aukuso Sua'ali'i"
+  },
+  {
+    "id":100011191,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":36.7659041988,
+    "fantasyPoints":37.75,
+    "position":"Fullback",
+    "name":"Lehi Hopoate"
+  },
+  {
+    "id":500647,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":36.7610808174,
+    "fantasyPoints":30.95,
+    "position":"Interchange",
+    "name":"Nathan Brown"
+  },
+  {
+    "id":503523,
+    "team":"Knights",
+    "projectedFantasyPoints":36.7588447034,
+    "fantasyPoints":40.1875,
+    "position":"Prop",
+    "name":"Jacob Saifiti"
+  },
+  {
+    "id":504251,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":36.5070133004,
+    "fantasyPoints":35.4285714286,
+    "position":"Prop",
+    "name":"Taniela Paseka"
+  },
+  {
+    "id":504462,
+    "team":"Titans",
+    "projectedFantasyPoints":36.483001844,
+    "fantasyPoints":37.0833333333,
+    "position":"Interchange",
+    "name":"Sam Verrills"
+  },
+  {
+    "id":500687,
+    "team":"Eels",
+    "projectedFantasyPoints":36.3892419626,
+    "fantasyPoints":39.375,
+    "position":"Interchange",
+    "name":"Junior Paulo"
+  },
+  {
+    "id":500872,
+    "team":"Titans",
+    "projectedFantasyPoints":36.3354947529,
+    "fantasyPoints":38.3043478261,
+    "position":"Centre",
+    "name":"Brian Kelly"
+  },
+  {
+    "id":500408,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":36.2653525258,
+    "fantasyPoints":38.2727272727,
+    "position":"2nd Row",
+    "name":"Viliame Kikau"
+  },
+  {
+    "id":505894,
+    "team":"Cowboys",
+    "projectedFantasyPoints":36.1898133096,
+    "fantasyPoints":33.7142857143,
+    "position":"Halfback",
+    "name":"Jake Clifford"
+  },
+  {
+    "id":507928,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":36.0436500059,
+    "fantasyPoints":38.2222222222,
+    "position":"Halfback",
+    "name":"Jayden Sullivan"
+  },
+  {
+    "id":100004833,
+    "team":"Broncos",
+    "projectedFantasyPoints":35.9611010145,
+    "fantasyPoints":34.5,
+    "position":"Replacement",
+    "name":"Xavier Willison"
+  },
+  {
+    "id":500601,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":35.9391234621,
+    "fantasyPoints":37.1176470588,
+    "position":"Interchange",
+    "name":"Kurt Mann"
+  },
+  {
+    "id":500499,
+    "team":"Eels",
+    "projectedFantasyPoints":35.8167337165,
+    "fantasyPoints":44.0,
+    "position":"2nd Row",
+    "name":"Bryce Cartwright"
+  },
+  {
+    "id":504788,
+    "team":"Storm",
+    "projectedFantasyPoints":35.7713470467,
+    "fantasyPoints":43.9047619048,
+    "position":"2nd Row",
+    "name":"Shawn Blore"
+  },
+  {
+    "id":502063,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":35.7658099563,
+    "fantasyPoints":31.4285714286,
+    "position":"Hooker",
+    "name":"Lachlan Croker"
+  },
+  {
+    "id":100004194,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":35.6986488356,
+    "fantasyPoints":34.6086956522,
+    "position":"Interchange",
+    "name":"Fonua Pole"
+  },
+  {
+    "id":509467,
+    "team":"Panthers",
+    "projectedFantasyPoints":35.6702850306,
+    "fantasyPoints":37.1739130435,
+    "position":"Centre",
+    "name":"Izack Tago"
+  },
+  {
+    "id":505701,
+    "team":"Broncos",
+    "projectedFantasyPoints":35.5866182455,
+    "fantasyPoints":38.1,
+    "position":"Halfback",
+    "name":"Jock Madden"
+  },
+  {
+    "id":500068,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":35.529061342,
+    "fantasyPoints":36.3529411765,
+    "position":"Interchange",
+    "name":"Aidan Sezer"
+  },
+  {
+    "id":505643,
+    "team":"Dolphins",
+    "projectedFantasyPoints":35.3763705127,
+    "fantasyPoints":34.347826087,
+    "position":"Centre",
+    "name":"Jake Averillo"
+  },
+  {
+    "id":500339,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":35.2172845861,
+    "fantasyPoints":39.3333333333,
+    "position":"Centre",
+    "name":"Jack Wighton"
+  },
+  {
+    "id":500327,
+    "team":"Dolphins",
+    "projectedFantasyPoints":35.1997356308,
+    "fantasyPoints":36.1304347826,
+    "position":"Interchange",
+    "name":"Mark Nicholls"
+  },
+  {
+    "id":100004649,
+    "team":"Broncos",
+    "projectedFantasyPoints":34.7993774854,
+    "fantasyPoints":41.1052631579,
+    "position":"Centre",
+    "name":"Selwyn Cobbo"
+  },
+  {
+    "id":502522,
+    "team":"Warriors",
+    "projectedFantasyPoints":34.710272817,
+    "fantasyPoints":34.0714285714,
+    "position":"Interchange",
+    "name":"Marata Niukore"
+  },
+  {
+    "id":507922,
+    "team":"Eels",
+    "projectedFantasyPoints":34.5546495078,
+    "fantasyPoints":40.0434782609,
+    "position":"Centre",
+    "name":"Will Penisini"
+  },
+  {
+    "id":508649,
+    "team":"Sharks",
+    "projectedFantasyPoints":34.5184080484,
+    "fantasyPoints":40.3043478261,
+    "position":"Replacement",
+    "name":"Kayal Iro"
+  },
+  {
+    "id":506628,
+    "team":"Eels",
+    "projectedFantasyPoints":34.5136163909,
+    "fantasyPoints":31.4375,
+    "position":"Interchange",
+    "name":"Kelma Tuilagi"
+  },
+  {
+    "id":100006524,
+    "team":"Raiders",
+    "projectedFantasyPoints":34.486898544,
+    "fantasyPoints":34.4545454545,
+    "position":"Five-Eighth",
+    "name":"Ethan Strange"
+  },
+  {
+    "id":500973,
+    "team":"Raiders",
+    "projectedFantasyPoints":34.4161742131,
+    "fantasyPoints":37.5217391304,
+    "position":"Prop",
+    "name":"Josh Papalii"
+  },
+  {
+    "id":500786,
+    "team":"Storm",
+    "projectedFantasyPoints":34.3265956116,
+    "fantasyPoints":34.1764705882,
+    "position":"Interchange",
+    "name":"Christian Welch"
+  },
+  {
+    "id":503571,
+    "team":"Knights",
+    "projectedFantasyPoints":34.0157290643,
+    "fantasyPoints":33.5909090909,
+    "position":"Interchange",
+    "name":"Daniel Saifiti"
+  },
+  {
+    "id":503964,
+    "team":"Dolphins",
+    "projectedFantasyPoints":33.9173056479,
+    "fantasyPoints":31.6818181818,
+    "position":"Lock",
+    "name":"Ray Stone"
+  },
+  {
+    "id":504609,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":33.8586729208,
+    "fantasyPoints":35.5652173913,
+    "position":"Lock",
+    "name":"Alex Seyfarth"
+  },
+  {
+    "id":503419,
+    "team":"Roosters",
+    "projectedFantasyPoints":33.7464578255,
+    "fantasyPoints":34.75,
+    "position":"Hooker",
+    "name":"Brandon Smith"
+  },
+  {
+    "id":100001634,
+    "team":"Storm",
+    "projectedFantasyPoints":33.5055385818,
+    "fantasyPoints":33.6923076923,
+    "position":"Winger",
+    "name":"Xavier Coates"
+  },
+  {
+    "id":507807,
+    "team":"Panthers",
+    "projectedFantasyPoints":33.2822297724,
+    "fantasyPoints":36.75,
+    "position":"Centre",
+    "name":"Taylan May"
+  },
+  {
+    "id":505864,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":33.1481755326,
+    "fantasyPoints":27.6315789474,
+    "position":"Interchange",
+    "name":"Bailey Hayward"
+  },
+  {
+    "id":505560,
+    "team":"Roosters",
+    "projectedFantasyPoints":33.1385461978,
+    "fantasyPoints":34.3571428571,
+    "position":"Prop",
+    "name":"Spencer Leniu"
+  },
+  {
+    "id":504326,
+    "team":"Sharks",
+    "projectedFantasyPoints":33.1291874323,
+    "fantasyPoints":38.7222222222,
+    "position":"Interchange",
+    "name":"Toby Rudolf"
+  },
+  {
+    "id":504316,
+    "team":"Broncos",
+    "projectedFantasyPoints":32.9734335563,
+    "fantasyPoints":32.0526315789,
+    "position":"Interchange",
+    "name":"Tyson Smoothy"
+  },
+  {
+    "id":501351,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":32.9614805544,
+    "fantasyPoints":35.0714285714,
+    "position":"Winger",
+    "name":"Josh Addo-Carr"
+  },
+  {
+    "id":503450,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":32.9189026239,
+    "fantasyPoints":34.5,
+    "position":"Prop",
+    "name":"Tevita Tatola"
+  },
+  {
+    "id":100006697,
+    "team":"Warriors",
+    "projectedFantasyPoints":32.8564094363,
+    "fantasyPoints":32.8333333333,
+    "position":"Centre",
+    "name":"Rocco Berry"
+  },
+  {
+    "id":508625,
+    "team":"Storm",
+    "projectedFantasyPoints":32.6837197797,
+    "fantasyPoints":29.0,
+    "position":"Interchange",
+    "name":"Tristan Powell"
+  },
+  {
+    "id":501781,
+    "team":"Roosters",
+    "projectedFantasyPoints":32.6564555535,
+    "fantasyPoints":36.6,
+    "position":"Prop",
+    "name":"Lindsay Collins"
+  },
+  {
+    "id":504371,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":32.5688714036,
+    "fantasyPoints":24.0,
+    "position":"Winger",
+    "name":"Gehamat Shibasaki"
+  },
+  {
+    "id":100008221,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":32.5055500961,
+    "fantasyPoints":25.0,
+    "position":"Winger",
+    "name":"Tyrone Munro"
+  },
+  {
+    "id":505642,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":32.4431293095,
+    "fantasyPoints":34.8095238095,
+    "position":"Winger",
+    "name":"Tommy Talau"
+  },
+  {
+    "id":500265,
+    "team":"Dolphins",
+    "projectedFantasyPoints":32.4292027277,
+    "fantasyPoints":30.7142857143,
+    "position":"Five-Eighth",
+    "name":"Kodi Nikorima"
+  },
+  {
+    "id":100004869,
+    "team":"Cowboys",
+    "projectedFantasyPoints":32.3943326805,
+    "fantasyPoints":33.7083333333,
+    "position":"Interchange",
+    "name":"Griffin Neame"
+  },
+  {
+    "id":100001636,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":32.3530524882,
+    "fantasyPoints":32.8235294118,
+    "position":"Replacement",
+    "name":"Toby Sexton"
+  },
+  {
+    "id":500602,
+    "team":"Cowboys",
+    "projectedFantasyPoints":32.3510592199,
+    "fantasyPoints":32.2,
+    "position":"Prop",
+    "name":"Jordan McLean"
+  },
+  {
+    "id":100009148,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":32.3058979041,
+    "fantasyPoints":37.9285714286,
+    "position":"Fullback",
+    "name":"Jye Gray"
+  },
+  {
+    "id":100003896,
+    "team":"Panthers",
+    "projectedFantasyPoints":32.2852809592,
+    "fantasyPoints":33.1111111111,
+    "position":"Interchange",
+    "name":"Jack Cole"
+  },
+  {
+    "id":100002660,
+    "team":"Panthers",
+    "projectedFantasyPoints":32.259370917,
+    "fantasyPoints":40.3846153846,
+    "position":"Halfback",
+    "name":"Brad Schneider"
+  },
+  {
+    "id":500209,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":32.2577479603,
+    "fantasyPoints":33.2380952381,
+    "position":"Winger",
+    "name":"Taane Milne"
+  },
+  {
+    "id":500264,
+    "team":"Dragons",
+    "projectedFantasyPoints":32.1748643283,
+    "fantasyPoints":32.4347826087,
+    "position":"Prop",
+    "name":"Francis Molo"
+  },
+  {
+    "id":504101,
+    "team":"Dragons",
+    "projectedFantasyPoints":32.0838646652,
+    "fantasyPoints":34.3684210526,
+    "position":"Centre",
+    "name":"Mosese Suli"
+  },
+  {
+    "id":504072,
+    "team":"Raiders",
+    "projectedFantasyPoints":32.0352049331,
+    "fantasyPoints":30.6956521739,
+    "position":"Interchange",
+    "name":"Tom Starling"
+  },
+  {
+    "id":500301,
+    "team":"Cowboys",
+    "projectedFantasyPoints":31.7949344524,
+    "fantasyPoints":29.380952381,
+    "position":"Prop",
+    "name":"Jason Taumalolo"
+  },
+  {
+    "id":503341,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":31.7459764838,
+    "fantasyPoints":30.4705882353,
+    "position":"Interchange",
+    "name":"Corey Waddell"
+  },
+  {
+    "id":100011308,
+    "team":"Dragons",
+    "projectedFantasyPoints":31.7321590648,
+    "fantasyPoints":33.4615384615,
+    "position":"Replacement",
+    "name":"Toby Couchman"
+  },
+  {
+    "id":100007811,
+    "team":"Cowboys",
+    "projectedFantasyPoints":31.7266554088,
+    "fantasyPoints":29.3913043478,
+    "position":"Interchange",
+    "name":"Kulikefu Finefeuiaki"
+  },
+  {
+    "id":500228,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":31.6579189808,
+    "fantasyPoints":32.8,
+    "position":"Prop",
+    "name":"David Klemmer"
+  },
+  {
+    "id":100013751,
+    "team":"Dragons",
+    "projectedFantasyPoints":31.5333510672,
+    "fantasyPoints":30.0,
+    "position":"Centre",
+    "name":"Savelio Tamale"
+  },
+  {
+    "id":503685,
+    "team":"Titans",
+    "projectedFantasyPoints":31.5304305889,
+    "fantasyPoints":36.125,
+    "position":"Interchange",
+    "name":"Erin Clark"
+  },
+  {
+    "id":500598,
+    "team":"Dolphins",
+    "projectedFantasyPoints":31.3029089767,
+    "fantasyPoints":32.8888888889,
+    "position":"2nd Row",
+    "name":"Felise Kaufusi"
+  },
+  {
+    "id":100003970,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":31.1620349846,
+    "fantasyPoints":24.3333333333,
+    "position":"Replacement",
+    "name":"Fletcher Myers"
+  },
+  {
+    "id":508480,
+    "team":"Dolphins",
+    "projectedFantasyPoints":31.0033930397,
+    "fantasyPoints":39.1428571429,
+    "position":"Fullback",
+    "name":"Trai Fuller"
+  },
+  {
+    "id":502487,
+    "team":"Warriors",
+    "projectedFantasyPoints":30.97678576,
+    "fantasyPoints":26.8421052632,
+    "position":"Winger",
+    "name":"Marcelo Montoya"
+  },
+  {
+    "id":500916,
+    "team":"Dragons",
+    "projectedFantasyPoints":30.9235840852,
+    "fantasyPoints":33.8571428571,
+    "position":"2nd Row",
+    "name":"Raymond Faitala-Mariner"
+  },
+  {
+    "id":500882,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":30.893233862,
+    "fantasyPoints":28.55,
+    "position":"Prop",
+    "name":"Josh Aloiai"
+  },
+  {
+    "id":504460,
+    "team":"Sharks",
+    "projectedFantasyPoints":30.7374002295,
+    "fantasyPoints":36.9565217391,
+    "position":"Prop",
+    "name":"Oregon Kaufusi"
+  },
+  {
+    "id":100006390,
+    "team":"Roosters",
+    "projectedFantasyPoints":30.6616284398,
+    "fantasyPoints":31.1,
+    "position":"Interchange",
+    "name":"Naufahu Whyte"
+  },
+  {
+    "id":510612,
+    "team":"Cowboys",
+    "projectedFantasyPoints":30.5978522084,
+    "fantasyPoints":31.5,
+    "position":"Centre",
+    "name":"Zac Laybutt"
+  },
+  {
+    "id":504265,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":30.5460971517,
+    "fantasyPoints":29.2380952381,
+    "position":"Prop",
+    "name":"Sean Keppie"
+  },
+  {
+    "id":100012669,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":30.4693848914,
+    "fantasyPoints":38.0,
+    "position":"Fullback",
+    "name":"Jahream Bula"
+  },
+  {
+    "id":504175,
+    "team":"Sharks",
+    "projectedFantasyPoints":30.4657001153,
+    "fantasyPoints":30.1904761905,
+    "position":"Centre",
+    "name":"Siosifa Talakai"
+  },
+  {
+    "id":500438,
+    "team":"Dolphins",
+    "projectedFantasyPoints":30.4306990587,
+    "fantasyPoints":31.6,
+    "position":"Interchange",
+    "name":"Tevita Pangai Junior"
+  },
+  {
+    "id":509529,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":30.4145057579,
+    "fantasyPoints":30.8181818182,
+    "position":"Interchange",
+    "name":"Tallis Duncan"
+  },
+  {
+    "id":503570,
+    "team":"Raiders",
+    "projectedFantasyPoints":30.3955731398,
+    "fantasyPoints":37.0,
+    "position":"Hooker",
+    "name":"Zac Woolford"
+  },
+  {
+    "id":100004534,
+    "team":"Broncos",
+    "projectedFantasyPoints":30.3371094254,
+    "fantasyPoints":31.8947368421,
+    "position":"Five-Eighth",
+    "name":"Ezra Mam"
+  },
+  {
+    "id":504426,
+    "team":"Raiders",
+    "projectedFantasyPoints":30.317808194,
+    "fantasyPoints":28.4545454545,
+    "position":"Interchange",
+    "name":"Emre Guler"
+  },
+  {
+    "id":504190,
+    "team":"Broncos",
+    "projectedFantasyPoints":30.1849419563,
+    "fantasyPoints":31.9130434783,
+    "position":"Hooker",
+    "name":"Billy Walters"
+  },
+  {
+    "id":506567,
+    "team":"Broncos",
+    "projectedFantasyPoints":30.1729986187,
+    "fantasyPoints":31.0434782609,
+    "position":"Interchange",
+    "name":"Kobe Hetherington"
+  },
+  {
+    "id":500008,
+    "team":"Roosters",
+    "projectedFantasyPoints":30.1593138715,
+    "fantasyPoints":29.0,
+    "position":"Interchange",
+    "name":"Jared Waerea-Hargreaves"
+  },
+  {
+    "id":501290,
+    "team":"Dragons",
+    "projectedFantasyPoints":30.0865797662,
+    "fantasyPoints":30.5454545455,
+    "position":"Interchange",
+    "name":"Hame Sele"
+  },
+  {
+    "id":100004109,
+    "team":"Raiders",
+    "projectedFantasyPoints":30.0796680454,
+    "fantasyPoints":30.3043478261,
+    "position":"Interchange",
+    "name":"Ata Mariota"
+  },
+  {
+    "id":501461,
+    "team":"Panthers",
+    "projectedFantasyPoints":30.0394382494,
+    "fantasyPoints":30.4782608696,
+    "position":"Prop",
+    "name":"Moses Leota"
+  },
+  {
+    "id":500584,
+    "team":"Dolphins",
+    "projectedFantasyPoints":30.0067159655,
+    "fantasyPoints":28.5909090909,
+    "position":"Prop",
+    "name":"Jesse Bromwich"
+  },
+  {
+    "id":500453,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":29.9886029708,
+    "fantasyPoints":28.5714285714,
+    "position":"Interchange",
+    "name":"Jacob Host"
+  },
+  {
+    "id":507670,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":29.9660597325,
+    "fantasyPoints":31.6470588235,
+    "position":"Winger",
+    "name":"Jason Saab"
+  },
+  {
+    "id":505811,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":29.9241154972,
+    "fantasyPoints":35.1428571429,
+    "position":"Centre",
+    "name":"Adam Doueihi"
+  },
+  {
+    "id":509851,
+    "team":"Broncos",
+    "projectedFantasyPoints":29.8780534944,
+    "fantasyPoints":29.8333333333,
+    "position":"Interchange",
+    "name":"Fletcher Baker"
+  },
+  {
+    "id":510228,
+    "team":"Broncos",
+    "projectedFantasyPoints":29.8695824498,
+    "fantasyPoints":29.5555555556,
+    "position":"2nd Row",
+    "name":"Brendan Piakura"
+  },
+  {
+    "id":504597,
+    "team":"Knights",
+    "projectedFantasyPoints":29.8659570144,
+    "fantasyPoints":28.6086956522,
+    "position":"Hooker",
+    "name":"Phoenix Crossland"
+  },
+  {
+    "id":100001619,
+    "team":"Titans",
+    "projectedFantasyPoints":29.7877655038,
+    "fantasyPoints":29.1739130435,
+    "position":"Winger",
+    "name":"Alofiana Khan-Pereira"
+  },
+  {
+    "id":503440,
+    "team":"Dragons",
+    "projectedFantasyPoints":29.6901486997,
+    "fantasyPoints":28.3636363636,
+    "position":"Interchange",
+    "name":"Blake Lawrie"
+  },
+  {
+    "id":509559,
+    "team":"Sharks",
+    "projectedFantasyPoints":29.6432115886,
+    "fantasyPoints":33.3333333333,
+    "position":"Winger",
+    "name":"Samuel Stonestreet"
+  },
+  {
+    "id":509444,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":29.6189438966,
+    "fantasyPoints":31.0833333333,
+    "position":"Interchange",
+    "name":"Davvy Moale"
+  },
+  {
+    "id":504065,
+    "team":"Cowboys",
+    "projectedFantasyPoints":29.6033736206,
+    "fantasyPoints":31.3333333333,
+    "position":"Interchange",
+    "name":"Sam McIntyre"
+  },
+  {
+    "id":100010997,
+    "team":"Storm",
+    "projectedFantasyPoints":29.3889464178,
+    "fantasyPoints":32.4285714286,
+    "position":"Winger",
+    "name":"Will Warbrick"
+  },
+  {
+    "id":506604,
+    "team":"Titans",
+    "projectedFantasyPoints":29.328637342,
+    "fantasyPoints":30.6666666667,
+    "position":"Interchange",
+    "name":"Jacob Alick-Wiencke"
+  },
+  {
+    "id":507850,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":29.1827962351,
+    "fantasyPoints":29.6,
+    "position":"2nd Row",
+    "name":"Ben Trbojevic"
+  },
+  {
+    "id":100006434,
+    "team":"Eels",
+    "projectedFantasyPoints":28.9483914499,
+    "fantasyPoints":28.5,
+    "position":"Interchange",
+    "name":"Charlie Guymer"
+  },
+  {
+    "id":500901,
+    "team":"Storm",
+    "projectedFantasyPoints":28.9438340217,
+    "fantasyPoints":27.9473684211,
+    "position":"Prop",
+    "name":"Tui Kamikamica"
+  },
+  {
+    "id":100007566,
+    "team":"Storm",
+    "projectedFantasyPoints":28.7429513592,
+    "fantasyPoints":29.3157894737,
+    "position":"Interchange",
+    "name":"Alec MacDonald"
+  },
+  {
+    "id":100010840,
+    "team":"Knights",
+    "projectedFantasyPoints":28.721607149,
+    "fantasyPoints":30.2,
+    "position":"Five-Eighth",
+    "name":"Will Pryce"
+  },
+  {
+    "id":508062,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":28.7194192278,
+    "fantasyPoints":32.6,
+    "position":"Centre",
+    "name":"Stephen Crichton"
+  },
+  {
+    "id":504363,
+    "team":"Dragons",
+    "projectedFantasyPoints":28.2787694357,
+    "fantasyPoints":32.95,
+    "position":"Five-Eighth",
+    "name":"Kyle Flanagan"
+  },
+  {
+    "id":508443,
+    "team":"Cowboys",
+    "projectedFantasyPoints":28.2112334646,
+    "fantasyPoints":37.5,
+    "position":"Winger",
+    "name":"Murray Taulagi"
+  },
+  {
+    "id":509847,
+    "team":"Cowboys",
+    "projectedFantasyPoints":28.1977973035,
+    "fantasyPoints":28.0,
+    "position":"Winger",
+    "name":"Semi Valemei"
+  },
+  {
+    "id":508408,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":28.1533886897,
+    "fantasyPoints":29.1666666667,
+    "position":"Interchange",
+    "name":"Samuel Hughes"
+  },
+  {
+    "id":502409,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":28.1035951797,
+    "fantasyPoints":29.8636363636,
+    "position":"Interchange",
+    "name":"Karl Lawton"
+  },
+  {
+    "id":509548,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":27.9200945976,
+    "fantasyPoints":30.0,
+    "position":"Interchange",
+    "name":"Caleb Navale"
+  },
+  {
+    "id":100004373,
+    "team":"Roosters",
+    "projectedFantasyPoints":27.8491371898,
+    "fantasyPoints":25.375,
+    "position":"2nd Row",
+    "name":"Siua Wong"
+  },
+  {
+    "id":100007619,
+    "team":"Raiders",
+    "projectedFantasyPoints":27.3482485605,
+    "fantasyPoints":29.1428571429,
+    "position":"Replacement",
+    "name":"James Schiller"
+  },
+  {
+    "id":100003194,
+    "team":"Dragons",
+    "projectedFantasyPoints":27.2391040835,
+    "fantasyPoints":28.9230769231,
+    "position":"Replacement",
+    "name":"Christian Tuipulotu"
+  },
+  {
+    "id":500087,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":27.2043961054,
+    "fantasyPoints":26.625,
+    "position":"Interchange",
+    "name":"Thomas Burgess"
+  },
+  {
+    "id":500904,
+    "team":"Eels",
+    "projectedFantasyPoints":27.1857597265,
+    "fantasyPoints":25.5,
+    "position":"Hooker",
+    "name":"Joey Lussick"
+  },
+  {
+    "id":502015,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":27.1655158457,
+    "fantasyPoints":35.9545454545,
+    "position":"Replacement",
+    "name":"Connor Tracey"
+  },
+  {
+    "id":100008220,
+    "team":"Titans",
+    "projectedFantasyPoints":27.1503376434,
+    "fantasyPoints":34.4,
+    "position":"Replacement",
+    "name":"Jojo Fifita"
+  },
+  {
+    "id":509484,
+    "team":"Dragons",
+    "projectedFantasyPoints":26.9126337038,
+    "fantasyPoints":37.2173913043,
+    "position":"Fullback",
+    "name":"Tyrell Sloan"
+  },
+  {
+    "id":500567,
+    "team":"Raiders",
+    "projectedFantasyPoints":26.8880134893,
+    "fantasyPoints":22.4782608696,
+    "position":"Hooker",
+    "name":"Danny Levi"
+  },
+  {
+    "id":504079,
+    "team":"Raiders",
+    "projectedFantasyPoints":26.5507740169,
+    "fantasyPoints":28.25,
+    "position":"Interchange",
+    "name":"Pasami Saulo"
+  },
+  {
+    "id":100009156,
+    "team":"Broncos",
+    "projectedFantasyPoints":26.4932843213,
+    "fantasyPoints":25.25,
+    "position":"Interchange",
+    "name":"Blake Mozer"
+  },
+  {
+    "id":506476,
+    "team":"Dolphins",
+    "projectedFantasyPoints":26.4597581943,
+    "fantasyPoints":29.7142857143,
+    "position":"Centre",
+    "name":"Tesi Niu"
+  },
+  {
+    "id":506392,
+    "team":"Raiders",
+    "projectedFantasyPoints":26.1886305161,
+    "fantasyPoints":21.375,
+    "position":"Centre",
+    "name":"Adam Cook"
+  },
+  {
+    "id":100006643,
+    "team":"Cowboys",
+    "projectedFantasyPoints":26.1634768575,
+    "fantasyPoints":27.1875,
+    "position":"Centre",
+    "name":"Viliami Vailea"
+  },
+  {
+    "id":503801,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":26.1049864223,
+    "fantasyPoints":31.1111111111,
+    "position":"Interchange",
+    "name":"Reuben Porter"
+  },
+  {
+    "id":502695,
+    "team":"Knights",
+    "projectedFantasyPoints":25.9918212177,
+    "fantasyPoints":31.9411764706,
+    "position":"Interchange",
+    "name":"Jack Cogger"
+  },
+  {
+    "id":500599,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":25.977625418,
+    "fantasyPoints":29.0,
+    "position":"Centre",
+    "name":"Richard Kennar"
+  },
+  {
+    "id":504714,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":25.948419034,
+    "fantasyPoints":31.4210526316,
+    "position":"Replacement",
+    "name":"Bronson Xerri"
+  },
+  {
+    "id":509634,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":25.7473826963,
+    "fantasyPoints":31.7894736842,
+    "position":"Centre",
+    "name":"Tolutau Koula"
+  },
+  {
+    "id":506259,
+    "team":"Titans",
+    "projectedFantasyPoints":25.7407107517,
+    "fantasyPoints":35.7692307692,
+    "position":"Centre",
+    "name":"AJ Brimson"
+  },
+  {
+    "id":506255,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":25.5569137387,
+    "fantasyPoints":20.5,
+    "position":"Winger",
+    "name":"Jaxson Paulo"
+  },
+  {
+    "id":508031,
+    "team":"Dragons",
+    "projectedFantasyPoints":25.3483980775,
+    "fantasyPoints":28.0,
+    "position":"Winger",
+    "name":"Mikaele Ravalawa"
+  },
+  {
+    "id":510220,
+    "team":"Raiders",
+    "projectedFantasyPoints":25.3477131448,
+    "fantasyPoints":28.375,
+    "position":"Winger",
+    "name":"Xavier Savage"
+  },
+  {
+    "id":505361,
+    "team":"Roosters",
+    "projectedFantasyPoints":25.2434243447,
+    "fantasyPoints":26.3684210526,
+    "position":"2nd Row",
+    "name":"Sitili Tupouniua"
+  },
+  {
+    "id":507915,
+    "team":"Raiders",
+    "projectedFantasyPoints":25.1687511639,
+    "fantasyPoints":27.0625,
+    "position":"Interchange",
+    "name":"Trey Mooney"
+  },
+  {
+    "id":505648,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":25.1590173862,
+    "fantasyPoints":23.0454545455,
+    "position":"Interchange",
+    "name":"Kurtis Morrin"
+  },
+  {
+    "id":501451,
+    "team":"Warriors",
+    "projectedFantasyPoints":25.1077350096,
+    "fantasyPoints":29.35,
+    "position":"Replacement",
+    "name":"Jazz Tevaga"
+  },
+  {
+    "id":100007515,
+    "team":"Dolphins",
+    "projectedFantasyPoints":25.0272284627,
+    "fantasyPoints":31.1304347826,
+    "position":"Winger",
+    "name":"Jack Bostock"
+  },
+  {
+    "id":506153,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":25.0155643485,
+    "fantasyPoints":26.7391304348,
+    "position":"Interchange",
+    "name":"Ethan Bullemor"
+  },
+  {
+    "id":504279,
+    "team":"Sharks",
+    "projectedFantasyPoints":24.9848263221,
+    "fantasyPoints":28.9565217391,
+    "position":"Fullback",
+    "name":"William Kennedy"
+  },
+  {
+    "id":500960,
+    "team":"Broncos",
+    "projectedFantasyPoints":24.8666308575,
+    "fantasyPoints":26.0,
+    "position":"Prop",
+    "name":"Martin Taupau"
+  },
+  {
+    "id":500576,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":24.8315256545,
+    "fantasyPoints":25.0,
+    "position":"Replacement",
+    "name":"Michael Chee Kam"
+  },
+  {
+    "id":503330,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":24.797550711,
+    "fantasyPoints":23.8333333333,
+    "position":"2nd Row",
+    "name":"Shaquai Mitchell"
+  },
+  {
+    "id":500222,
+    "team":"Sharks",
+    "projectedFantasyPoints":24.7768274798,
+    "fantasyPoints":23.3333333333,
+    "position":"Interchange",
+    "name":"Dale Finucane"
+  },
+  {
+    "id":100006093,
+    "team":"Panthers",
+    "projectedFantasyPoints":24.7622697608,
+    "fantasyPoints":21.5,
+    "position":"Replacement",
+    "name":"Isaiah Iongi"
+  },
+  {
+    "id":509842,
+    "team":"Warriors",
+    "projectedFantasyPoints":24.7404482773,
+    "fantasyPoints":25.2,
+    "position":"Winger",
+    "name":"Edward Kosi"
+  },
+  {
+    "id":507765,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":24.723772344,
+    "fantasyPoints":27.25,
+    "position":"Winger",
+    "name":"Junior Tupou"
+  },
+  {
+    "id":505952,
+    "team":"Dragons",
+    "projectedFantasyPoints":24.7047838932,
+    "fantasyPoints":27.4,
+    "position":"Interchange",
+    "name":"Connor Muhleisen"
+  },
+  {
+    "id":506183,
+    "team":"Eels",
+    "projectedFantasyPoints":24.6500010341,
+    "fantasyPoints":27.5,
+    "position":"Five-Eighth",
+    "name":"Daejarn Asi"
+  },
+  {
+    "id":100006296,
+    "team":"Warriors",
+    "projectedFantasyPoints":24.6245405995,
+    "fantasyPoints":35.1428571429,
+    "position":"Replacement",
+    "name":"Ali Leiataua"
+  },
+  {
+    "id":504842,
+    "team":"Dolphins",
+    "projectedFantasyPoints":24.4794127513,
+    "fantasyPoints":23.9090909091,
+    "position":"Halfback",
+    "name":"Sean O'Sullivan"
+  },
+  {
+    "id":507924,
+    "team":"Dragons",
+    "projectedFantasyPoints":24.4139082933,
+    "fantasyPoints":28.0833333333,
+    "position":"Centre",
+    "name":"Max Feagai"
+  },
+  {
+    "id":501394,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":24.2775628044,
+    "fantasyPoints":25.6,
+    "position":"Interchange",
+    "name":"Siliva Havili"
+  },
+  {
+    "id":500585,
+    "team":"Dolphins",
+    "projectedFantasyPoints":24.2635428501,
+    "fantasyPoints":27.347826087,
+    "position":"Interchange",
+    "name":"Kenneath Bromwich"
+  },
+  {
+    "id":508026,
+    "team":"Warriors",
+    "projectedFantasyPoints":24.2429882325,
+    "fantasyPoints":20.8333333333,
+    "position":"Replacement",
+    "name":"Adam Pompey"
+  },
+  {
+    "id":100006877,
+    "team":"Storm",
+    "projectedFantasyPoints":24.1171377799,
+    "fantasyPoints":24.0,
+    "position":"Interchange",
+    "name":"Keagan Russell-Smith"
+  },
+  {
+    "id":501281,
+    "team":"Storm",
+    "projectedFantasyPoints":24.049932575,
+    "fantasyPoints":28.6470588235,
+    "position":"Interchange",
+    "name":"Nelson Asofa-Solomona"
+  },
+  {
+    "id":505527,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":23.9963560687,
+    "fantasyPoints":10.0,
+    "position":"Centre",
+    "name":"Declan Casey"
+  },
+  {
+    "id":500617,
+    "team":"Dragons",
+    "projectedFantasyPoints":23.9850687389,
+    "fantasyPoints":27.4285714286,
+    "position":"Centre",
+    "name":"Jack Bird"
+  },
+  {
+    "id":503533,
+    "team":"Dolphins",
+    "projectedFantasyPoints":23.9706207621,
+    "fantasyPoints":28.7,
+    "position":"Interchange",
+    "name":"Josh Kerr"
+  },
+  {
+    "id":504148,
+    "team":"Raiders",
+    "projectedFantasyPoints":23.5143390626,
+    "fantasyPoints":29.2380952381,
+    "position":"Centre",
+    "name":"Sebastian Kris"
+  },
+  {
+    "id":506375,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":23.3543799527,
+    "fantasyPoints":24.0,
+    "position":"Winger",
+    "name":"Blake Wilson"
+  },
+  {
+    "id":500454,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":23.3279934406,
+    "fantasyPoints":27.8666666667,
+    "position":"Halfback",
+    "name":"Drew Hutchison"
+  },
+  {
+    "id":509297,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":23.3059909594,
+    "fantasyPoints":26.8333333333,
+    "position":"Interchange",
+    "name":"Sione Fainu"
+  },
+  {
+    "id":100003925,
+    "team":"Eels",
+    "projectedFantasyPoints":23.1630506055,
+    "fantasyPoints":22.6666666667,
+    "position":"Five-Eighth",
+    "name":"Ethan Sanders"
+  },
+  {
+    "id":100007297,
+    "team":"Raiders",
+    "projectedFantasyPoints":23.0759397332,
+    "fantasyPoints":26.0,
+    "position":"Fullback",
+    "name":"Chevy Stewart"
+  },
+  {
+    "id":508629,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":23.0746577474,
+    "fantasyPoints":25.2727272727,
+    "position":"Interchange",
+    "name":"Jake Simpkin"
+  },
+  {
+    "id":100000129,
+    "team":"Raiders",
+    "projectedFantasyPoints":22.9826268022,
+    "fantasyPoints":24.0,
+    "position":"Interchange",
+    "name":"Simi Sasagi"
+  },
+  {
+    "id":504411,
+    "team":"Eels",
+    "projectedFantasyPoints":22.9011284097,
+    "fantasyPoints":29.3636363636,
+    "position":"Winger",
+    "name":"Bailey Simonsson"
+  },
+  {
+    "id":506007,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":22.8147298726,
+    "fantasyPoints":29.3076923077,
+    "position":"Centre",
+    "name":"Justin Olam"
+  },
+  {
+    "id":100006585,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":22.7356539869,
+    "fantasyPoints":23.0,
+    "position":"Halfback",
+    "name":"Jamie Humphreys"
+  },
+  {
+    "id":507253,
+    "team":"Eels",
+    "projectedFantasyPoints":22.6760706463,
+    "fantasyPoints":25.3333333333,
+    "position":"Centre",
+    "name":"Morgan Harper"
+  },
+  {
+    "id":504372,
+    "team":"Knights",
+    "projectedFantasyPoints":22.3723009626,
+    "fantasyPoints":25.4,
+    "position":"Winger",
+    "name":"Enari Tuala"
+  },
+  {
+    "id":504298,
+    "team":"Knights",
+    "projectedFantasyPoints":22.2186618746,
+    "fantasyPoints":24.0,
+    "position":"Interchange",
+    "name":"Mat Croker"
+  },
+  {
+    "id":500600,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":22.1783247786,
+    "fantasyPoints":25.7142857143,
+    "position":"Prop",
+    "name":"Matthew Lodge"
+  },
+  {
+    "id":503600,
+    "team":"Storm",
+    "projectedFantasyPoints":22.1526037664,
+    "fantasyPoints":26.3333333333,
+    "position":"Centre",
+    "name":"Reimis Smith"
+  },
+  {
+    "id":505612,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":22.0196283078,
+    "fantasyPoints":24.3125,
+    "position":"Interchange",
+    "name":"Harrison Edwards"
+  },
+  {
+    "id":509762,
+    "team":"Eels",
+    "projectedFantasyPoints":21.8728244408,
+    "fantasyPoints":25.0,
+    "position":"Winger",
+    "name":"Sean Russell"
+  },
+  {
+    "id":500735,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":21.8409074326,
+    "fantasyPoints":22.0,
+    "position":"Prop",
+    "name":"Liam Knight"
+  },
+  {
+    "id":500213,
+    "team":"Sharks",
+    "projectedFantasyPoints":21.7223974248,
+    "fantasyPoints":22.6666666667,
+    "position":"Interchange",
+    "name":"Braden Hamlin-Uele"
+  },
+  {
+    "id":509394,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":21.5496277229,
+    "fantasyPoints":24.8181818182,
+    "position":"Winger",
+    "name":"Charlie Staines"
+  },
+  {
+    "id":500610,
+    "team":"Storm",
+    "projectedFantasyPoints":21.5006539345,
+    "fantasyPoints":20.0,
+    "position":"Centre",
+    "name":"Young Tonumaipea"
+  },
+  {
+    "id":505987,
+    "team":"Broncos",
+    "projectedFantasyPoints":21.3900566926,
+    "fantasyPoints":23.8333333333,
+    "position":"2nd Row",
+    "name":"Jaiyden Hunt"
+  },
+  {
+    "id":504891,
+    "team":"Eels",
+    "projectedFantasyPoints":21.3247576482,
+    "fantasyPoints":25.1363636364,
+    "position":"Interchange",
+    "name":"Brendan Hands"
+  },
+  {
+    "id":501744,
+    "team":"Warriors",
+    "projectedFantasyPoints":21.221101115,
+    "fantasyPoints":19.3,
+    "position":"Interchange",
+    "name":"Bunty Afoa"
+  },
+  {
+    "id":100008874,
+    "team":"Roosters",
+    "projectedFantasyPoints":21.1503088096,
+    "fantasyPoints":15.0,
+    "position":"Interchange",
+    "name":"De La Salle Va'a"
+  },
+  {
+    "id":501245,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":20.7877052591,
+    "fantasyPoints":26.6666666667,
+    "position":"Winger",
+    "name":"Jacob Gagai"
+  },
+  {
+    "id":100006687,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":20.7233476346,
+    "fantasyPoints":23.7,
+    "position":"Replacement",
+    "name":"Harry Hayes"
+  },
+  {
+    "id":505373,
+    "team":"Eels",
+    "projectedFantasyPoints":20.3829451404,
+    "fantasyPoints":18.8333333333,
+    "position":"Interchange",
+    "name":"Dan Keir"
+  },
+  {
+    "id":503322,
+    "team":"Panthers",
+    "projectedFantasyPoints":20.3741962148,
+    "fantasyPoints":21.8421052632,
+    "position":"Interchange",
+    "name":"Matthew Eisenhuth"
+  },
+  {
+    "id":100013303,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":20.2955338498,
+    "fantasyPoints":22.4285714286,
+    "position":"Winger",
+    "name":"Jeral Skelton"
+  },
+  {
+    "id":100009053,
+    "team":"Titans",
+    "projectedFantasyPoints":19.9022714837,
+    "fantasyPoints":20.8947368421,
+    "position":"Interchange",
+    "name":"Josiah Pahulu"
+  },
+  {
+    "id":506851,
+    "team":"Warriors",
+    "projectedFantasyPoints":19.8211638552,
+    "fantasyPoints":24.9444444444,
+    "position":"Interchange",
+    "name":"Chanel Harris-Tavita"
+  },
+  {
+    "id":503336,
+    "team":"Knights",
+    "projectedFantasyPoints":19.4727527454,
+    "fantasyPoints":22.2380952381,
+    "position":"Interchange",
+    "name":"Jack Hetherington"
+  },
+  {
+    "id":100006297,
+    "team":"Storm",
+    "projectedFantasyPoints":19.4631497231,
+    "fantasyPoints":29.0625,
+    "position":"Winger",
+    "name":"Sualauvi Faalogo"
+  },
+  {
+    "id":504134,
+    "team":"Raiders",
+    "projectedFantasyPoints":19.3038758442,
+    "fantasyPoints":24.4,
+    "position":"Winger",
+    "name":"Nick Cotric"
+  },
+  {
+    "id":505889,
+    "team":"Broncos",
+    "projectedFantasyPoints":19.2696260286,
+    "fantasyPoints":26.0,
+    "position":"Winger",
+    "name":"Jesse Arthars"
+  },
+  {
+    "id":506446,
+    "team":"Dolphins",
+    "projectedFantasyPoints":19.1352372613,
+    "fantasyPoints":15.5,
+    "position":"Interchange",
+    "name":"Lachlan Hubner"
+  },
+  {
+    "id":100004865,
+    "team":"Storm",
+    "projectedFantasyPoints":18.8703188088,
+    "fantasyPoints":24.3529411765,
+    "position":"Interchange",
+    "name":"Jack Howarth"
+  },
+  {
+    "id":506197,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":18.7946253266,
+    "fantasyPoints":20.9411764706,
+    "position":"Centre",
+    "name":"Solomona Faataape"
+  },
+  {
+    "id":504830,
+    "team":"Warriors",
+    "projectedFantasyPoints":18.7528040689,
+    "fantasyPoints":19.75,
+    "position":"Interchange",
+    "name":"Freddy Lussick"
+  },
+  {
+    "id":500933,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":18.7289603721,
+    "fantasyPoints":25.6875,
+    "position":"Interchange",
+    "name":"Toafofoa Sipley"
+  },
+  {
+    "id":507833,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":18.7015943289,
+    "fantasyPoints":21.45,
+    "position":"Interchange",
+    "name":"Peter Mamouzelos"
+  },
+  {
+    "id":500657,
+    "team":"Dragons",
+    "projectedFantasyPoints":18.5671803821,
+    "fantasyPoints":17.9285714286,
+    "position":"Interchange",
+    "name":"Ben Murdoch-Masila"
+  },
+  {
+    "id":100006848,
+    "team":"Eels",
+    "projectedFantasyPoints":18.4125468144,
+    "fantasyPoints":29.6363636364,
+    "position":"Replacement",
+    "name":"Blaize Talagi"
+  },
+  {
+    "id":504075,
+    "team":"Knights",
+    "projectedFantasyPoints":18.2864735564,
+    "fantasyPoints":21.9,
+    "position":"Replacement",
+    "name":"Brodie Jones"
+  },
+  {
+    "id":506548,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":18.2686089851,
+    "fantasyPoints":22.125,
+    "position":"Centre",
+    "name":"Isaiah Tass"
+  },
+  {
+    "id":500038,
+    "team":"Titans",
+    "projectedFantasyPoints":17.8865947719,
+    "fantasyPoints":19.9565217391,
+    "position":"Lock",
+    "name":"Isaac Liu"
+  },
+  {
+    "id":505676,
+    "team":"Eels",
+    "projectedFantasyPoints":17.7440530473,
+    "fantasyPoints":23.0714285714,
+    "position":"Replacement",
+    "name":"Luca Moretti"
+  },
+  {
+    "id":508502,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":17.5725168601,
+    "fantasyPoints":15.0,
+    "position":"Interchange",
+    "name":"Gordon Chan Kum Tong"
+  },
+  {
+    "id":100005207,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":17.4667920468,
+    "fantasyPoints":21.5,
+    "position":"Winger",
+    "name":"Raymond Tuaimalo Vaega"
+  },
+  {
+    "id":500108,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":17.4580630223,
+    "fantasyPoints":27.0,
+    "position":"Winger",
+    "name":"Alex Johnston"
+  },
+  {
+    "id":504378,
+    "team":"Titans",
+    "projectedFantasyPoints":17.4062213226,
+    "fantasyPoints":19.6875,
+    "position":"Interchange",
+    "name":"Keenan Palasia"
+  },
+  {
+    "id":507846,
+    "team":"Raiders",
+    "projectedFantasyPoints":17.2299606813,
+    "fantasyPoints":34.4761904762,
+    "position":"Replacement",
+    "name":"Kaeo Weekes"
+  },
+  {
+    "id":100010528,
+    "team":"Panthers",
+    "projectedFantasyPoints":17.1557165381,
+    "fantasyPoints":25.5,
+    "position":"Replacement",
+    "name":"Ativalu Lisati"
+  },
+  {
+    "id":100011678,
+    "team":"Panthers",
+    "projectedFantasyPoints":17.1311299341,
+    "fantasyPoints":26.0,
+    "position":"Winger",
+    "name":"Casey McLean"
+  },
+  {
+    "id":508306,
+    "team":"Eels",
+    "projectedFantasyPoints":17.0951075927,
+    "fantasyPoints":16.7142857143,
+    "position":"Prop",
+    "name":"Wiremu Greig"
+  },
+  {
+    "id":501578,
+    "team":"Eels",
+    "projectedFantasyPoints":17.0333920999,
+    "fantasyPoints":15.0,
+    "position":"Prop",
+    "name":"Ofahiki Ogden"
+  },
+  {
+    "id":100008216,
+    "team":"Storm",
+    "projectedFantasyPoints":17.027186475,
+    "fantasyPoints":18.6666666667,
+    "position":"2nd Row",
+    "name":"Joe Chan"
+  },
+  {
+    "id":500136,
+    "team":"Sharks",
+    "projectedFantasyPoints":16.8689095807,
+    "fantasyPoints":18.2941176471,
+    "position":"Prop",
+    "name":"Royce Hunt"
+  },
+  {
+    "id":501235,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":16.5982235643,
+    "fantasyPoints":18.7,
+    "position":"Replacement",
+    "name":"Brent Naden"
+  },
+  {
+    "id":100011335,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":16.2952301387,
+    "fantasyPoints":21.6,
+    "position":"Winger",
+    "name":"Luke Laulilii"
+  },
+  {
+    "id":507814,
+    "team":"Panthers",
+    "projectedFantasyPoints":15.9916344389,
+    "fantasyPoints":16.2142857143,
+    "position":"Interchange",
+    "name":"Mavrik Geyer"
+  },
+  {
+    "id":508254,
+    "team":"Warriors",
+    "projectedFantasyPoints":15.9250457788,
+    "fantasyPoints":19.5454545455,
+    "position":"Fullback",
+    "name":"Taine Tuaupiki"
+  },
+  {
+    "id":507645,
+    "team":"Panthers",
+    "projectedFantasyPoints":15.8639317491,
+    "fantasyPoints":23.4444444444,
+    "position":"Replacement",
+    "name":"Daine Laurie"
+  },
+  {
+    "id":507987,
+    "team":"Storm",
+    "projectedFantasyPoints":15.8608025242,
+    "fantasyPoints":26.3125,
+    "position":"Replacement",
+    "name":"Grant Anderson"
+  },
+  {
+    "id":100008396,
+    "team":"Dragons",
+    "projectedFantasyPoints":15.7842887524,
+    "fantasyPoints":17.8888888889,
+    "position":"Interchange",
+    "name":"Ryan Couchman"
+  },
+  {
+    "id":100006533,
+    "team":"Roosters",
+    "projectedFantasyPoints":15.6744965229,
+    "fantasyPoints":20.0,
+    "position":"Interchange",
+    "name":"Blake Steep"
+  },
+  {
+    "id":505578,
+    "team":"Titans",
+    "projectedFantasyPoints":15.6237248811,
+    "fantasyPoints":22.0,
+    "position":"Centre",
+    "name":"Aaron Schoupp"
+  },
+  {
+    "id":504952,
+    "team":"Storm",
+    "projectedFantasyPoints":15.3570510556,
+    "fantasyPoints":18.7142857143,
+    "position":"Interchange",
+    "name":"Lazarus Vaalepu"
+  },
+  {
+    "id":500266,
+    "team":"Broncos",
+    "projectedFantasyPoints":15.3103436175,
+    "fantasyPoints":17.4705882353,
+    "position":"Replacement",
+    "name":"Corey Oates"
+  },
+  {
+    "id":500251,
+    "team":"Cowboys",
+    "projectedFantasyPoints":15.2901352555,
+    "fantasyPoints":17.4375,
+    "position":"Interchange",
+    "name":"Jake Granville"
+  },
+  {
+    "id":100006631,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":15.1900954519,
+    "fantasyPoints":17.4444444444,
+    "position":"Interchange",
+    "name":"Latu Fainu"
+  },
+  {
+    "id":100008929,
+    "team":"Cowboys",
+    "projectedFantasyPoints":14.8955545393,
+    "fantasyPoints":16.0,
+    "position":"Interchange",
+    "name":"Jamal Shibasaki"
+  },
+  {
+    "id":100015907,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":14.7912834321,
+    "fantasyPoints":21.0,
+    "position":"Winger",
+    "name":"Solomon Alaimalo"
+  },
+  {
+    "id":100004700,
+    "team":"Sharks",
+    "projectedFantasyPoints":14.7766182281,
+    "fantasyPoints":27.2380952381,
+    "position":"Interchange",
+    "name":"Daniel Atkinson"
+  },
+  {
+    "id":100013674,
+    "team":"Warriors",
+    "projectedFantasyPoints":14.5785304746,
+    "fantasyPoints":16.75,
+    "position":"Interchange",
+    "name":"Leka Halasima"
+  },
+  {
+    "id":509864,
+    "team":"Sharks",
+    "projectedFantasyPoints":14.4831339987,
+    "fantasyPoints":18.2,
+    "position":"Interchange",
+    "name":"Tuku Hau Tapuha"
+  },
+  {
+    "id":509281,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":14.4199336569,
+    "fantasyPoints":9.6666666667,
+    "position":"Centre",
+    "name":"Starford To'a"
+  },
+  {
+    "id":504678,
+    "team":"Roosters",
+    "projectedFantasyPoints":14.3697197879,
+    "fantasyPoints":21.3333333333,
+    "position":"Interchange",
+    "name":"Egan Butcher"
+  },
+  {
+    "id":100012134,
+    "team":"Warriors",
+    "projectedFantasyPoints":14.3575042855,
+    "fantasyPoints":16.5555555556,
+    "position":"Replacement",
+    "name":"Jacob Laban"
+  },
+  {
+    "id":504582,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":14.3497018481,
+    "fantasyPoints":17.2727272727,
+    "position":"Fullback",
+    "name":"Blake Taaffe"
+  },
+  {
+    "id":100006658,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":14.1276498551,
+    "fantasyPoints":16.5555555556,
+    "position":"Replacement",
+    "name":"Tallyn Da Silva"
+  },
+  {
+    "id":505478,
+    "team":"Titans",
+    "projectedFantasyPoints":14.06707881,
+    "fantasyPoints":18.4285714286,
+    "position":"Replacement",
+    "name":"Harley Smith-Shields"
+  },
+  {
+    "id":509506,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":14.0457316092,
+    "fantasyPoints":18.1818181818,
+    "position":"Replacement",
+    "name":"Justin Matamua"
+  },
+  {
+    "id":504006,
+    "team":"Roosters",
+    "projectedFantasyPoints":14.0254767893,
+    "fantasyPoints":20.6923076923,
+    "position":"Winger",
+    "name":"Fetalaiga Pauga"
+  },
+  {
+    "id":100006263,
+    "team":"Panthers",
+    "projectedFantasyPoints":13.980246128,
+    "fantasyPoints":16.25,
+    "position":"Interchange",
+    "name":"Luron Patea"
+  },
+  {
+    "id":509843,
+    "team":"Warriors",
+    "projectedFantasyPoints":13.9006395157,
+    "fantasyPoints":16.0,
+    "position":"Interchange",
+    "name":"Tom Ale"
+  },
+  {
+    "id":501287,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":13.8656265347,
+    "fantasyPoints":21.0,
+    "position":"Winger",
+    "name":"Izaac Tu\u2019itupou Thompson"
+  },
+  {
+    "id":100009453,
+    "team":"Titans",
+    "projectedFantasyPoints":13.6537531592,
+    "fantasyPoints":12.0,
+    "position":"2nd Row",
+    "name":"Arama Hau"
+  },
+  {
+    "id":504377,
+    "team":"Cowboys",
+    "projectedFantasyPoints":13.4999274042,
+    "fantasyPoints":15.1,
+    "position":"Replacement",
+    "name":"Thomas Mikaele"
+  },
+  {
+    "id":504787,
+    "team":"Eels",
+    "projectedFantasyPoints":13.4762869161,
+    "fantasyPoints":15.3333333333,
+    "position":"Winger",
+    "name":"Jake Tago"
+  },
+  {
+    "id":100006861,
+    "team":"Titans",
+    "projectedFantasyPoints":13.4437879636,
+    "fantasyPoints":10.3333333333,
+    "position":"Replacement",
+    "name":"Jaylan De Groot"
+  },
+  {
+    "id":510488,
+    "team":"Warriors",
+    "projectedFantasyPoints":13.3547059506,
+    "fantasyPoints":20.2,
+    "position":"Centre",
+    "name":"Moala Graham-Taufa"
+  },
+  {
+    "id":100007927,
+    "team":"Knights",
+    "projectedFantasyPoints":13.2583873197,
+    "fantasyPoints":15.5,
+    "position":"Winger",
+    "name":"Thomas Jenkins"
+  },
+  {
+    "id":500275,
+    "team":"Dolphins",
+    "projectedFantasyPoints":13.2422992486,
+    "fantasyPoints":15.75,
+    "position":"Replacement",
+    "name":"Jarrod Wallace"
+  },
+  {
+    "id":100005899,
+    "team":"Dolphins",
+    "projectedFantasyPoints":13.1416736975,
+    "fantasyPoints":16.4,
+    "position":"Interchange",
+    "name":"Kurt Donoghoe"
+  },
+  {
+    "id":100006946,
+    "team":"Knights",
+    "projectedFantasyPoints":12.6561590837,
+    "fantasyPoints":24.0,
+    "position":"Centre",
+    "name":"Kyle McCarthy"
+  },
+  {
+    "id":505713,
+    "team":"Raiders",
+    "projectedFantasyPoints":12.5073973943,
+    "fantasyPoints":16.9375,
+    "position":"Centre",
+    "name":"Albert Hopoate"
+  },
+  {
+    "id":100013336,
+    "team":"Warriors",
+    "projectedFantasyPoints":12.4101566864,
+    "fantasyPoints":17.8,
+    "position":"Replacement",
+    "name":"Demitric Sifakula"
+  },
+  {
+    "id":504151,
+    "team":"Broncos",
+    "projectedFantasyPoints":12.3773135569,
+    "fantasyPoints":18.4666666667,
+    "position":"Replacement",
+    "name":"Tristan Sailor"
+  },
+  {
+    "id":501280,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":12.2727736653,
+    "fantasyPoints":10.4,
+    "position":"Lock",
+    "name":"Jake Turpin"
+  },
+  {
+    "id":100009139,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":12.1743121177,
+    "fantasyPoints":14.0,
+    "position":"Interchange",
+    "name":"Liam Le Blanc"
+  },
+  {
+    "id":100006630,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":12.1001787953,
+    "fantasyPoints":15.6666666667,
+    "position":"Centre",
+    "name":"Josh Feledy"
+  },
+  {
+    "id":505142,
+    "team":"Broncos",
+    "projectedFantasyPoints":11.7908435388,
+    "fantasyPoints":20.7777777778,
+    "position":"Halfback",
+    "name":"Josh Rogers"
+  },
+  {
+    "id":504669,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":11.6839321241,
+    "fantasyPoints":22.1666666667,
+    "position":"Replacement",
+    "name":"Dean Hawkins"
+  },
+  {
+    "id":500003,
+    "team":"Roosters",
+    "projectedFantasyPoints":11.4373944563,
+    "fantasyPoints":21.3076923077,
+    "position":"Replacement",
+    "name":"Michael Jennings"
+  },
+  {
+    "id":100004781,
+    "team":"Cowboys",
+    "projectedFantasyPoints":11.3981616499,
+    "fantasyPoints":17.375,
+    "position":"Centre",
+    "name":"Tom Chester"
+  },
+  {
+    "id":100011250,
+    "team":"Eels",
+    "projectedFantasyPoints":11.1236631682,
+    "fantasyPoints":13.3333333333,
+    "position":"Interchange",
+    "name":"Matthew Arthur"
+  },
+  {
+    "id":100006683,
+    "team":"Broncos",
+    "projectedFantasyPoints":11.1206094959,
+    "fantasyPoints":14.0,
+    "position":"Centre",
+    "name":"Josiah Karapani"
+  },
+  {
+    "id":100007144,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":11.0513078303,
+    "fantasyPoints":12.5,
+    "position":"Interchange",
+    "name":"Jordan Miller"
+  },
+  {
+    "id":509448,
+    "team":"Knights",
+    "projectedFantasyPoints":10.9713257972,
+    "fantasyPoints":10.3333333333,
+    "position":"Centre",
+    "name":"Krystian Mapapalangi"
+  },
+  {
+    "id":100001537,
+    "team":"Storm",
+    "projectedFantasyPoints":10.9414193121,
+    "fantasyPoints":10.0,
+    "position":"Centre",
+    "name":"Dean Ieremia"
+  },
+  {
+    "id":100006657,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":10.8269787718,
+    "fantasyPoints":13.6363636364,
+    "position":"Interchange",
+    "name":"Heath Mason"
+  },
+  {
+    "id":100006574,
+    "team":"Panthers",
+    "projectedFantasyPoints":10.7215290219,
+    "fantasyPoints":14.5,
+    "position":"Replacement",
+    "name":"Jesse McLean"
+  },
+  {
+    "id":100004272,
+    "team":"Sharks",
+    "projectedFantasyPoints":10.7085771704,
+    "fantasyPoints":10.0,
+    "position":"Interchange",
+    "name":"Jesse Colquhoun"
+  },
+  {
+    "id":503919,
+    "team":"Dragons",
+    "projectedFantasyPoints":10.6753935889,
+    "fantasyPoints":21.4285714286,
+    "position":"Replacement",
+    "name":"Jesse Marschke"
+  },
+  {
+    "id":100008940,
+    "team":"Cowboys",
+    "projectedFantasyPoints":10.2617571384,
+    "fantasyPoints":11.1,
+    "position":"Centre",
+    "name":"Jaxon Purdue"
+  },
+  {
+    "id":506460,
+    "team":"Titans",
+    "projectedFantasyPoints":10.2320142231,
+    "fantasyPoints":17.3684210526,
+    "position":"Halfback",
+    "name":"Tanah Boyd"
+  },
+  {
+    "id":508341,
+    "team":"Panthers",
+    "projectedFantasyPoints":10.2230701409,
+    "fantasyPoints":13.0833333333,
+    "position":"Interchange",
+    "name":"Trent Toelau"
+  },
+  {
+    "id":501341,
+    "team":"Eels",
+    "projectedFantasyPoints":10.2211253891,
+    "fantasyPoints":11.6875,
+    "position":"Interchange",
+    "name":"Makahesi Makatoa"
+  },
+  {
+    "id":500170,
+    "team":"Cowboys",
+    "projectedFantasyPoints":9.7145124904,
+    "fantasyPoints":12.8333333333,
+    "position":"Interchange",
+    "name":"Jack Gosiewski"
+  },
+  {
+    "id":500908,
+    "team":"Storm",
+    "projectedFantasyPoints":9.6260412147,
+    "fantasyPoints":12.3333333333,
+    "position":"Interchange",
+    "name":"Tepai Moeroa"
+  },
+  {
+    "id":500168,
+    "team":"Storm",
+    "projectedFantasyPoints":9.5666160003,
+    "fantasyPoints":12.1111111111,
+    "position":"Replacement",
+    "name":"Bronson Garlick"
+  },
+  {
+    "id":505564,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":9.4228042167,
+    "fantasyPoints":16.0,
+    "position":"Halfback",
+    "name":"Lachlan Ilias"
+  },
+  {
+    "id":501462,
+    "team":"Storm",
+    "projectedFantasyPoints":9.1353170532,
+    "fantasyPoints":4.0,
+    "position":"Centre",
+    "name":"Marion Seve"
+  },
+  {
+    "id":505631,
+    "team":"Eels",
+    "projectedFantasyPoints":9.0921948386,
+    "fantasyPoints":11.2,
+    "position":"Interchange",
+    "name":"Matt Doorey"
+  },
+  {
+    "id":502708,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":9.0086518974,
+    "fantasyPoints":10.2,
+    "position":"Prop",
+    "name":"Poasa Faamausili"
+  },
+  {
+    "id":505413,
+    "team":"Sharks",
+    "projectedFantasyPoints":8.9234557718,
+    "fantasyPoints":13.5,
+    "position":"Interchange",
+    "name":"Billy Burns"
+  },
+  {
+    "id":501595,
+    "team":"Titans",
+    "projectedFantasyPoints":8.8478916378,
+    "fantasyPoints":10.1428571429,
+    "position":"Interchange",
+    "name":"Joe Stimson"
+  },
+  {
+    "id":502412,
+    "team":"Storm",
+    "projectedFantasyPoints":8.8427623888,
+    "fantasyPoints":11.0,
+    "position":"Interchange",
+    "name":"Chris Lewis"
+  },
+  {
+    "id":500326,
+    "team":"Dolphins",
+    "projectedFantasyPoints":8.7821668733,
+    "fantasyPoints":13.0,
+    "position":"Interchange",
+    "name":"Anthony Milford"
+  },
+  {
+    "id":507965,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":8.7691521407,
+    "fantasyPoints":9.5,
+    "position":"Interchange",
+    "name":"Kitione Kautoga"
+  },
+  {
+    "id":100007930,
+    "team":"Titans",
+    "projectedFantasyPoints":8.7183481182,
+    "fantasyPoints":11.0,
+    "position":"Interchange",
+    "name":"Iszac Fa'asuamaleaui"
+  },
+  {
+    "id":507945,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":8.4656710441,
+    "fantasyPoints":12.3333333333,
+    "position":"Interchange",
+    "name":"Lipoi Hopoi"
+  },
+  {
+    "id":100007379,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":8.322906044,
+    "fantasyPoints":5.75,
+    "position":"Reserve",
+    "name":"Alex Lobb"
+  },
+  {
+    "id":507549,
+    "team":"Warriors",
+    "projectedFantasyPoints":8.2089709609,
+    "fantasyPoints":10.0,
+    "position":"Interchange",
+    "name":"Paul Roache"
+  },
+  {
+    "id":500889,
+    "team":"Roosters",
+    "projectedFantasyPoints":7.958194204,
+    "fantasyPoints":11.0,
+    "position":"Interchange",
+    "name":"Zach Dockar-Clay"
+  },
+  {
+    "id":100012312,
+    "team":"Dragons",
+    "projectedFantasyPoints":7.8719080431,
+    "fantasyPoints":14.0,
+    "position":"Replacement",
+    "name":"Lyhkan King-Togia"
+  },
+  {
+    "id":100006621,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":7.6785464031,
+    "fantasyPoints":9.0,
+    "position":"Interchange",
+    "name":"Tim Johannssen"
+  },
+  {
+    "id":504196,
+    "team":"Dragons",
+    "projectedFantasyPoints":7.5660381796,
+    "fantasyPoints":9.9230769231,
+    "position":"Interchange",
+    "name":"Michael Molo"
+  },
+  {
+    "id":507057,
+    "team":"Panthers",
+    "projectedFantasyPoints":7.3481561084,
+    "fantasyPoints":9.0,
+    "position":"Interchange",
+    "name":"Preston Riki"
+  },
+  {
+    "id":100000346,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":7.2112669255,
+    "fantasyPoints":12.1666666667,
+    "position":"Replacement",
+    "name":"Clayton Faulalo"
+  },
+  {
+    "id":100015074,
+    "team":"Knights",
+    "projectedFantasyPoints":7.0423197287,
+    "fantasyPoints":1.0,
+    "position":"Replacement",
+    "name":"Sebastian Su'a"
+  },
+  {
+    "id":506443,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":7.0079832403,
+    "fantasyPoints":5.5,
+    "position":"Interchange",
+    "name":"Ben Condon"
+  },
+  {
+    "id":509443,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":6.8543604051,
+    "fantasyPoints":10.1,
+    "position":"Halfback",
+    "name":"Dion Teaupa"
+  },
+  {
+    "id":500837,
+    "team":"Dragons",
+    "projectedFantasyPoints":6.8465300151,
+    "fantasyPoints":8.4285714286,
+    "position":"Interchange",
+    "name":"Fa'amanu Brown"
+  },
+  {
+    "id":509579,
+    "team":"Roosters",
+    "projectedFantasyPoints":6.7164288245,
+    "fantasyPoints":10.5333333333,
+    "position":"Interchange",
+    "name":"Sandon Smith"
+  },
+  {
+    "id":510366,
+    "team":"Dolphins",
+    "projectedFantasyPoints":6.4204794256,
+    "fantasyPoints":9.75,
+    "position":"Replacement",
+    "name":"Oryn Keeley"
+  },
+  {
+    "id":505512,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":6.289742612,
+    "fantasyPoints":6.5,
+    "position":"Prop",
+    "name":"Chris Patolo"
+  },
+  {
+    "id":100007013,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":5.8090191314,
+    "fantasyPoints":8.3333333333,
+    "position":"Replacement",
+    "name":"Eli Clark"
+  },
+  {
+    "id":500150,
+    "team":"Sharks",
+    "projectedFantasyPoints":5.7115909139,
+    "fantasyPoints":5.1666666667,
+    "position":"Replacement",
+    "name":"Jayden Berrell"
+  },
+  {
+    "id":507849,
+    "team":"Dragons",
+    "projectedFantasyPoints":5.5270035556,
+    "fantasyPoints":7.6666666667,
+    "position":"Interchange",
+    "name":"Viliami Fifita"
+  },
+  {
+    "id":509388,
+    "team":"Raiders",
+    "projectedFantasyPoints":4.8512387785,
+    "fantasyPoints":6.0,
+    "position":"Interchange",
+    "name":"Jordan Martin"
+  },
+  {
+    "id":509527,
+    "team":"Knights",
+    "projectedFantasyPoints":4.4144398771,
+    "fantasyPoints":9.3636363636,
+    "position":"Replacement",
+    "name":"Thomas Cant"
+  },
+  {
+    "id":508067,
+    "team":"Storm",
+    "projectedFantasyPoints":4.4042527633,
+    "fantasyPoints":8.1111111111,
+    "position":"Replacement",
+    "name":"Kane Bradley"
+  },
+  {
+    "id":508307,
+    "team":"Raiders",
+    "projectedFantasyPoints":4.2289642065,
+    "fantasyPoints":6.5,
+    "position":"Interchange",
+    "name":"Peter Hola"
+  },
+  {
+    "id":502756,
+    "team":"Panthers",
+    "projectedFantasyPoints":4.0537017932,
+    "fantasyPoints":10.8,
+    "position":"Interchange",
+    "name":"Soni Luke"
+  },
+  {
+    "id":100007922,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":3.9912671043,
+    "fantasyPoints":7.5,
+    "position":"Replacement",
+    "name":"Aitasi James"
+  },
+  {
+    "id":503529,
+    "team":"Knights",
+    "projectedFantasyPoints":3.793694865,
+    "fantasyPoints":6.8,
+    "position":"Replacement",
+    "name":"Jed Cartwright"
+  },
+  {
+    "id":509779,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":3.7653805092,
+    "fantasyPoints":10.0,
+    "position":"Replacement",
+    "name":"Asu Kepaoa"
+  },
+  {
+    "id":100009134,
+    "team":"Broncos",
+    "projectedFantasyPoints":3.1205950547,
+    "fantasyPoints":8.125,
+    "position":"Replacement",
+    "name":"Benjamin Te Kura"
+  },
+  {
+    "id":501184,
+    "team":"Panthers",
+    "projectedFantasyPoints":2.6934200983,
+    "fantasyPoints":2.3333333333,
+    "position":"Replacement",
+    "name":"Tyrone Peachey"
+  },
+  {
+    "id":500665,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":2.3931390454,
+    "fantasyPoints":5.5714285714,
+    "position":"Interchange",
+    "name":"Aaron Woods"
+  },
+  {
+    "id":509778,
+    "team":"Titans",
+    "projectedFantasyPoints":2.3564419897,
+    "fantasyPoints":3.1428571429,
+    "position":"Replacement",
+    "name":"Tony Francis"
+  },
+  {
+    "id":504666,
+    "team":"Sharks",
+    "projectedFantasyPoints":2.3550639978,
+    "fantasyPoints":6.8,
+    "position":"Replacement",
+    "name":"Mawene Hiroti"
+  },
+  {
+    "id":100004168,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":1.8181648232,
+    "fantasyPoints":3.5,
+    "position":"Replacement",
+    "name":"Tony Sukkar"
+  },
+  {
+    "id":504535,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":1.7078109601,
+    "fantasyPoints":5.0,
+    "position":"Interchange",
+    "name":"Matthew French"
+  },
+  {
+    "id":100006286,
+    "team":"Warriors",
+    "projectedFantasyPoints":1.6800103214,
+    "fantasyPoints":3.0,
+    "position":"Replacement",
+    "name":"Zyon Maiu'u"
+  },
+  {
+    "id":100003904,
+    "team":"Dolphins",
+    "projectedFantasyPoints":1.6501099468,
+    "fantasyPoints":3.5,
+    "position":"Replacement",
+    "name":"Mason Teague"
+  },
+  {
+    "id":100006660,
+    "team":"Wests Tigers",
+    "projectedFantasyPoints":1.0714599535,
+    "fantasyPoints":5.3333333333,
+    "position":"Replacement",
+    "name":"Kit Laulilii"
+  },
+  {
+    "id":100010520,
+    "team":"Roosters",
+    "projectedFantasyPoints":0.1586587886,
+    "fantasyPoints":1.0,
+    "position":"Replacement",
+    "name":"Ethan King"
+  },
+  {
+    "id":100007675,
+    "team":"Storm",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Coby Williamson"
+  },
+  {
+    "id":100012912,
+    "team":"Raiders",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Jed Stuart"
+  },
+  {
+    "id":506904,
+    "team":"Dragons",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Alec Tuitavake"
+  },
+  {
+    "id":100007888,
+    "team":"Cowboys",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Thomas Duffy"
+  },
+  {
+    "id":509464,
+    "team":"Sharks",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Niwhai Puru"
+  },
+  {
+    "id":505828,
+    "team":"Bulldogs",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Hayze Perham"
+  },
+  {
+    "id":505672,
+    "team":"Rabbitohs",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Bayleigh Bentley-Hape"
+  },
+  {
+    "id":509765,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Jake Arthur"
+  },
+  {
+    "id":509561,
+    "team":"Sharks",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Kade Dykes"
+  },
+  {
+    "id":100004271,
+    "team":"Sharks",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Tom Rodwell"
+  },
+  {
+    "id":100011856,
+    "team":"Broncos",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Israel Leota"
+  },
+  {
+    "id":100006241,
+    "team":"Dragons",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Hamish Stewart"
+  },
+  {
+    "id":100009160,
+    "team":"Broncos",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Va'a Semu"
+  },
+  {
+    "id":100003968,
+    "team":"Sharks",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Replacement",
+    "name":"Chris Vea'ila"
+  },
+  {
+    "id":503927,
+    "team":"Sea Eagles",
+    "projectedFantasyPoints":0.0010995472,
+    "fantasyPoints":0.0,
+    "position":"Interchange",
+    "name":"Dean Matterson"
+  }
+]

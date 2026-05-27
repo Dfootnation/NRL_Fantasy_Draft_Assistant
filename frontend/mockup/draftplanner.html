@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NRL Fantasy AI Assistant - Draft Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <h1>NRL Fantasy AI Assistant</h1>
+        <p>Draft Strategy Planner</p>
+    </header>
+
+    <main class="draft-container">
+
+        <div class="planner-form-container">
+            <form class="planner-form">
+                <div class="form-group">
+                    <label for="draft-round">Your Draft Round:</label>
+                    <select id="draft-round">
+                        <option value="1">Round 1</option>
+                        <option value="2">Round 2</option>
+                        <option value="3">Round 3</option>
+                        <option value="4">Round 4</option>
+                        <option value="5">Round 5</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="draft-pick">Your Pick in Round:</label>
+                    <select id="draft-pick">
+                        <option value="1">Pick 1</option>
+                        <option value="2">Pick 2</option>
+                        <option value="3">Pick 3</option>
+                        <option value="4">Pick 4</option>
+                        <option value="5">Pick 5</option>
+                        <option value="6">Pick 6</option>
+                        <option value="7">Pick 7</option>
+                        <option value="8">Pick 8</option>
+                        <option value="9">Pick 9</option>
+                        <option value="10">Pick 10</option>
+                        <option value="11">Pick 11</option>
+                        <option value="12">Pick 12</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="total-players">Total Players in Draft:</label>
+                    <select id="total-players">
+                        <option value="8">8 Players</option>
+                        <option value="10" selected>10 Players</option>
+                        <option value="12">12 Players</option>
+                        <option value="14">14 Players</option>
+                        <option value="16">16 Players</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="scoring-system">Scoring System:</label>
+                    <select id="scoring-system">
+                        <option value="nrl" selected>NRL Fantasy Draft</option>
+                        <option value="supercoach">Supercoach Draft</option>
+                    </select>
+                </div>
+                <button type="submit" class="generate-button">Generate Draft Plan</button>
+            </form>
+        </div>
+
+        <div class="plan-output">
+            <h2>Your Personalized Draft Strategy</h2>
+            <div class="strategy-guide">
+                <p><strong>Based on your draft position (Round 1, Pick 3) in a 10-player league using NRL Fantasy Draft scoring:</strong></p>
+
+                <h3>Round 1 Strategy</h3>
+                <p>With your early pick, focus on securing elite talent that will anchor your team. The top players are typically off the board quickly, so aim for:</p>
+                <ul>
+                    <li><strong>James Tedesco (SYD-FLB)</strong> - Elite fullback with consistent high points. Perfect for your slot as he's likely available and provides immediate value.</li>
+                    <li><strong>Cameron Munster (MEL-HLF)</strong> - Dual-threat halfback with strong rushing and passing stats. If Tedesco is gone, this is your backup plan for Round 1.</li>
+                    <li><strong>Nathan Cleary (PAN-HLF)</strong> - Another premium halfback option. Consider if you're building around a dual-threat QB style playmaker.</li>
+                </ul>
+
+                <h3>Round 2 Strategy</h3>
+                <p>By Round 2, the elite tier is usually depleted, so shift to very good players who can be weekly starters:</p>
+                <ul>
+                    <li><strong>Dylan Edwards (PEN-FLB)</strong> - Strong fullback option if you missed out on Tedesco. Good floor with upside.</li>
+                    <li><strong>Tom Trbojevic (MAN-CTR)</strong> - Reliable centre with high volume. Great for fantasy points consistency.</li>
+                    <li><strong>Isaah Yeo (PEN-SEC)</strong> - Versatile forward who contributes in multiple categories. Solid value pick.</li>
+                </ul>
+
+                <p><strong>Key Considerations:</strong></p>
+                <ul>
+                    <li>Monitor ADP (Average Draft Position) as the draft progresses - players may fall if there's a run on certain positions.</li>
+                    <li>Balance your team early: consider position scarcity, especially at fullback and halfback.</li>
+                    <li>Have backup plans ready for each position to avoid reaching in panic.</li>
+                </ul>
+
+                <p><em>This strategy is generated based on current projections and historical data. Actual draft results may vary based on other participants' preferences.</em></p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2025 NRL Fantasy AI</p>
+    </footer>
+
+</body>
+</html>

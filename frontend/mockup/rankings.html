@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NRL Fantasy AI Assistant - Player Rankings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <h1>NRL Fantasy AI Assistant</h1>
+        <p>Player Rankings & Projections</p>
+    </header>
+
+    <main class="draft-container">
+
+        <div class="rankings-controls">
+            <div class="filter-group">
+                <label for="position-filter">Filter by Position:</label>
+                <select id="position-filter">
+                    <option value="all">All Positions</option>
+                    <option value="FLB">Fullback (FLB)</option>
+                    <option value="WNG">Winger (WNG)</option>
+                    <option value="CTR">Centre (CTR)</option>
+                    <option value="HLF">Halfback (HLF)</option>
+                    <option value="SEC">Second Row (SEC)</option>
+                    <option value="PRP">Prop (PRP)</option>
+                    <option value="HKR">Hooker (HKR)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="rankings-table-container">
+            <table class="rankings-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Player</th>
+                        <th>Position</th>
+                        <th>Projected Points</th>
+                        <th>Start/Sit Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <!-- Tier 1: Top 5 -->
+                    <tr class="tier-header">
+                        <td colspan="5"><h3>Tier 1 (Elite Players)</h3></td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>James Tedesco (SYD)</td>
+                        <td>FLB</td>
+                        <td>78.5</td>
+                        <td>5/5</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Cameron Munster (MEL)</td>
+                        <td>HLF</td>
+                        <td>76.2</td>
+                        <td>5/5</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Nathan Cleary (PAN)</td>
+                        <td>HLF</td>
+                        <td>74.8</td>
+                        <td>5/5</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Payne Haas (BRI)</td>
+                        <td>PRP</td>
+                        <td>73.1</td>
+                        <td>5/5</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Tom Trbojevic (MAN)</td>
+                        <td>CTR</td>
+                        <td>72.9</td>
+                        <td>4/5</td>
+                    </tr>
+
+                    <!-- Tier 2: Next 5 -->
+                    <tr class="tier-header">
+                        <td colspan="5"><h3>Tier 2 (Very Good Players)</h3></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Dylan Edwards (PEN)</td>
+                        <td>FLB</td>
+                        <td>71.4</td>
+                        <td>4/5</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Isaah Yeo (PEN)</td>
+                        <td>SEC</td>
+                        <td>69.7</td>
+                        <td>4/5</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Hamiso Tabuai-Fidow (NQL)</td>
+                        <td>WNG</td>
+                        <td>68.3</td>
+                        <td>4/5</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Jordan Rapana (CAN)</td>
+                        <td>WNG</td>
+                        <td>67.8</td>
+                        <td>3/5</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Jarryd Hayne (GOL)</td>
+                        <td>FLB</td>
+                        <td>66.5</td>
+                        <td>3/5</td>
+                    </tr>
+
+                    <!-- Tier 3: Next 5 -->
+                    <tr class="tier-header">
+                        <td colspan="5"><h3>Tier 3 (Good Players)</h3></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Jamayne Isaako (DOL)</td>
+                        <td>WNG</td>
+                        <td>65.2</td>
+                        <td>3/5</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Shaun Johnson (NZL)</td>
+                        <td>HLF</td>
+                        <td>64.7</td>
+                        <td>3/5</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Valentine Holmes (NQL)</td>
+                        <td>CTR</td>
+                        <td>63.9</td>
+                        <td>3/5</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Joseph Manu (SYD)</td>
+                        <td>WNG</td>
+                        <td>62.4</td>
+                        <td>2/5</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Kodi Nikorima (NQL)</td>
+                        <td>HLF</td>
+                        <td>61.8</td>
+                        <td>2/5</td>
+                    </tr>
+
+                    <!-- Tier 4: Next 5 -->
+                    <tr class="tier-header">
+                        <td colspan="5"><h3>Tier 4 (Solid Players)</h3></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>David Klemmer (NQL)</td>
+                        <td>PRP</td>
+                        <td>60.5</td>
+                        <td>2/5</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Josh Addo-Carr (MEL)</td>
+                        <td>WNG</td>
+                        <td>59.7</td>
+                        <td>2/5</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Andrew Fifita (CRN)</td>
+                        <td>SEC</td>
+                        <td>58.9</td>
+                        <td>2/5</td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Jack Wighton (CAN)</td>
+                        <td>CTR</td>
+                        <td>57.4</td>
+                        <td>1/5</td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Ben Hunt (STI)</td>
+                        <td>HLF</td>
+                        <td>56.8</td>
+                        <td>1/5</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2025 NRL Fantasy AI</p>
+    </footer>
+
+</body>
+</html>

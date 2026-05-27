@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NRL Fantasy AI Assistant - Live Draft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <h1>NRL Fantasy AI Draft Assistant</h1>
+        <p>Real-time AI-powered draft support</p>
+    </header>
+
+    <main class="draft-container">
+
+        <div class="draft-info">
+            <div class="draft-status">
+                <span class="label">Draft Status:</span>
+                <span class="value status-live">Round 8, Pick 2</span>
+            </div>
+            <div class="timer">
+                <span class="label">Your Pick In:</span>
+                <span id="countdown" class="urgent">00:45</span>
+            </div>
+            <div class="connection">
+                <span class="label">Draft Room:</span>
+                <span class="value">NRL League #12345</span>
+            </div>
+        </div>
+
+        <div class="draft-players-container">
+
+            <div class="player-list recommendations">
+                <h2>AI Draft Recommendations</h2>
+                <div class="recommendation-priority">
+                    <span class="priority-high">High Priority</span>
+                </div>
+                <div class="player-card recommended urgent">
+                    <div class="player-info">
+                        <span class="player-name">Dylan Edwards</span>
+                        <span class="player-team">PEN</span>
+                        <span class="player-position">FLB</span>
+                    </div>
+                    <div class="player-stats">
+                        <p class="stat-item">Avg Pts: <strong>72.3</strong></p>
+                        <p class="stat-item">ADP: <strong>Round 7</strong></p>
+                        <p class="stat-item">AI Insight: "Available below value. Perfect for your pick slot."</p>
+                    </div>
+                    <button class="pick-button">Draft</button>
+                </div>
+                <div class="recommendation-priority">
+                    <span class="priority-medium">Backup Options</span>
+                </div>
+                <div class="player-card recommended">
+                    <div class="player-info">
+                        <span class="player-name">Tom Trbojevic</span>
+                        <span class="player-team">MAN</span>
+                        <span class="player-position">CTR</span>
+                    </div>
+                    <div class="player-stats">
+                        <p class="stat-item">Avg Pts: <strong>68.7</strong></p>
+                        <p class="stat-item">ADP: <strong>Round 8</strong></p>
+                        <p class="stat-item">AI Insight: "Solid floor, potential breakout season."</p>
+                    </div>
+                    <button class="pick-button">Draft</button>
+                </div>
+                <div class="player-card recommended">
+                    <div class="player-info">
+                        <span class="player-name">Isaah Yeo</span>
+                        <span class="player-team">PEN</span>
+                        <span class="player-position">SEC</span>
+                    </div>
+                    <div class="player-stats">
+                        <p class="stat-item">Avg Pts: <strong>65.4</strong></p>
+                        <p class="stat-item">ADP: <strong>Round 9</strong></p>
+                        <p class="stat-item">AI Insight: "Undervalued depth option with upside."</p>
+                    </div>
+                    <button class="pick-button">Draft</button>
+                </div>
+            </div>
+
+            <div class="player-list live-feed">
+                <h2>Live Draft Feed</h2>
+                <div class="draft-pick-feed">
+                    <div class="pick-entry recent">
+                        <span class="pick-time">2:15 PM</span>
+                        <span class="pick-detail">Team Alpha drafted James Tedesco (SYD-FLB)</span>
+                    </div>
+                    <div class="pick-entry recent">
+                        <span class="pick-time">2:14 PM</span>
+                        <span class="pick-detail">Team Bravo drafted Nathan Cleary (PAN-HLF)</span>
+                    </div>
+                    <div class="pick-entry">
+                        <span class="pick-time">2:13 PM</span>
+                        <span class="pick-detail">Team Charlie drafted Cameron Munster (MEL-HLF)</span>
+                    </div>
+                    <div class="pick-entry">
+                        <span class="pick-time">2:12 PM</span>
+                        <span class="pick-detail">Team Delta drafted Payne Haas (BRI-PRP)</span>
+                    </div>
+                    <div class="pick-entry">
+                        <span class="pick-time">2:11 PM</span>
+                        <span class="pick-detail">Team Echo drafted Hamiso Tabuai-Fidow (NQL-WNG)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="player-list strategy">
+                <h2>Draft Strategy</h2>
+                <div class="strategy-card">
+                    <h3>Position Scarcity Alert</h3>
+                    <p>⚠️ Only 3 elite fullbacks remain. Dylan Edwards is your last high-value option.</p>
+                </div>
+                <div class="strategy-card">
+                    <h3>Draft Flow Analysis</h3>
+                    <p>Draft is running faster than projected. Consider reaching for Edwards now.</p>
+                </div>
+                <div class="strategy-card">
+                    <h3>Auto-Pick Settings</h3>
+                    <label for="auto-pick">
+                        <input type="checkbox" id="auto-pick" checked>
+                        Enable auto-pick if time expires
+                    </label>
+                </div>
+                <div class="strategy-card">
+                    <h3>Trade Value Monitor</h3>
+                    <p>Edwards' value may drop in Round 9. Pick now for maximum trade leverage.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2025 NRL Fantasy AI</p>
+    </footer>
+
+</body>
+</html>

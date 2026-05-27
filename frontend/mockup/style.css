@@ -1,0 +1,442 @@
+/* Basic Reset and Variables */
+:root {
+    --primary-color: #004d99; /* Dark Blue */
+    --secondary-color: #e5002b; /* Red */
+    --background-color: #f0f2f5; /* Light Grey */
+    --card-background: #ffffff;
+    --text-color: #333;
+    --border-color: #ccc;
+    --recommend-highlight: #ffcc00; /* Yellow */
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.app-header {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.app-header h1 {
+    margin: 0 0 5px;
+}
+
+.draft-container {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Info Bar */
+.draft-info {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--card-background);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.timer #countdown {
+    color: var(--secondary-color);
+}
+
+/* Main Content Area */
+.draft-players-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.player-list {
+    background-color: var(--card-background);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.player-list h2 {
+    margin-top: 0;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+#player-search {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* Player Cards */
+.player-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.player-card.recommended {
+    border-left: 5px solid var(--recommend-highlight);
+    background-color: #fffbe6;
+    border-color: #ffeb99;
+}
+
+.player-info {
+    flex-grow: 1;
+}
+
+.player-name {
+    font-weight: bold;
+    font-size: 1.1em;
+    display: block;
+}
+
+.player-team, .player-position {
+    font-size: 0.9em;
+    color: #666;
+    margin-right: 10px;
+}
+
+.player-stats {
+    flex-shrink: 1;
+    text-align: right;
+    font-size: 0.9em;
+    color: #555;
+    margin-left: 10px;
+    word-break: break-word;
+}
+
+.stat-item {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.pick-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+.pick-button:hover {
+    background-color: var(--secondary-color);
+}
+
+.app-footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Draft Assistant Specific Styles */
+.recommendation-priority {
+    margin: 15px 0 10px 0;
+    font-weight: bold;
+}
+
+.priority-high {
+    color: var(--secondary-color);
+    background-color: rgba(229, 0, 43, 0.1);
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.priority-medium {
+    color: #ff6600;
+    background-color: rgba(255, 102, 0, 0.1);
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.urgent {
+    color: var(--secondary-color) !important;
+    font-weight: bold;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.status-live {
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+.live-feed .player-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.draft-pick-feed {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.pick-entry {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.9em;
+}
+
+.pick-entry.recent {
+    background-color: rgba(255, 204, 0, 0.1);
+    border-left: 3px solid var(--recommend-highlight);
+    font-weight: bold;
+}
+
+.pick-time {
+    color: #666;
+    font-size: 0.8em;
+}
+
+.pick-detail {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.strategy-card {
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #fafafa;
+}
+
+.strategy-card h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+    font-size: 1em;
+}
+
+.strategy-card p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+/* Rankings Page Styles */
+.rankings-controls {
+    display: flex;
+    justify-content: flex-start;
+    background-color: var(--card-background);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-group label {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.filter-group select {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: var(--card-background);
+}
+
+.rankings-table-container {
+    background-color: var(--card-background);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    overflow-x: auto;
+}
+
+.rankings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9em;
+}
+
+.rankings-table th {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px 8px;
+    text-align: left;
+    border-bottom: 2px solid var(--border-color);
+    font-weight: bold;
+}
+
+.rankings-table td {
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.rankings-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.rankings-table tr:hover {
+    background-color: #f0f0f0;
+}
+
+.tier-header {
+    background-color: var(--secondary-color) !important;
+    color: #fff;
+}
+
+.tier-header h3 {
+    margin: 0;
+    padding: 10px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.tier-header td {
+    border: none;
+    padding: 0;
+}
+
+/* Draft Planner Page Styles */
+.planner-form-container {
+    background-color: var(--card-background);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.planner-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--text-color);
+}
+
+.form-group select {
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: var(--card-background);
+}
+
+.generate-button {
+    grid-column: 1 / -1;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.generate-button:hover {
+    background-color: var(--secondary-color);
+}
+
+.plan-output {
+    background-color: var(--card-background);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.plan-output h2 {
+    margin-top: 0;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.strategy-guide {
+    line-height: 1.6;
+}
+
+.strategy-guide h3 {
+    color: var(--primary-color);
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.strategy-guide ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.strategy-guide li {
+    margin-bottom: 8px;
+}
+
+.strategy-guide em {
+    font-style: italic;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .draft-players-container {
+        flex-direction: row;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+    .player-list {
+        flex: 1;
+        min-width: 300px;
+    }
+    .player-list.recommendations {
+        max-width: 350px;
+    }
+    .player-list.available {
+        flex: 2;
+    }
+    .player-list.live-feed,
+    .player-list.strategy {
+        flex: 1;
+        min-width: 300px;
+    }
+}

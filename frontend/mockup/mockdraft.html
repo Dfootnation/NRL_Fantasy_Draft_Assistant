@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NRL Fantasy AI Assistant - Mock Draft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <h1>NRL Fantasy AI Draft</h1>
+        <p>Your turn to pick!</p>
+    </header>
+
+    <main class="draft-container">
+
+        <div class="draft-info">
+            <div class="timer">
+                <span class="label">Time to Pick:</span>
+                <span id="countdown">01:30</span>
+            </div>
+            <div class="pick-details">
+                <span class="label">Your Pick:</span>
+                <span class="value">Round 5, Pick 3</span>
+            </div>
+        </div>
+
+        <div class="draft-players-container">
+
+            <div class="player-list recommendations">
+                <h2>AI Recommendations</h2>
+                <div class="player-card recommended">
+                    <div class="player-info">
+                        <span class="player-name">Nathan Cleary</span>
+                        <span class="player-team">PAN</span>
+                        <span class="player-position">HLF</span>
+                    </div>
+                    <div class="player-stats">
+                        <p class="stat-item">Avg Pts: <strong>78.5</strong></p>
+                        <p class="stat-item">Projection: <strong>82.1</strong></p>
+                        <p class="stat-item">Insight: "Elite goal-kicker and playmaker. High floor, high ceiling."</p>
+                    </div>
+                    <button class="pick-button">Draft</button>
+                </div>
+                <div class="player-card recommended">
+                    <div class="player-info">
+                        <span class="player-name">Harry Grant</span>
+                        <span class="player-team">MEL</span>
+                        <span class="player-position">HOK</span>
+                    </div>
+                    <div class="player-stats">
+                        <p class="stat-item">Avg Pts: <strong>65.2</strong></p>
+                        <p class="stat-item">Projection: <strong>70.5</strong></p>
+                        <p class="stat-item">Insight: "Top-tier hooker. Consistent with great attacking upside."</p>
+                    </div>
+                    <button class="pick-button">Draft</button>
+                </div>
+            </div>
+
+            <div class="player-list available">
+                <h2>Available Players</h2>
+                <input type="text" id="player-search" placeholder="Search players...">
+                <div class="player-card">
+                    <div class="player-info">
+                        <span class="player-name">James Tedesco</span>
+                        <span class="player-team">SYD</span>
+                        <span class="player-position">FLB</span>
+                    </div>
+                    <div class="player-stats">
+                        <p>Avg Pts: <strong>55.1</strong></p>
+                    </div>
+                    <button class="pick-button">Draft</button>
+                </div>
+                <div class="player-card">
+                    <div class="player-info">
+                        <span class="player-name">Cameron Murray</span>
+                        <span class="player-team">SOU</span>
+                        <span class="player-position">MID</span>
+                    </div>
+                    <div class="player-stats">
+                        <p>Avg Pts: <strong>60.3</strong></p>
+                    </div>
+                    <button class="pick-button">Draft</button>
+                </div>
+                <div class="player-card">
+                    <div class="player-info">
+                        <span class="player-name">Reuben Cotter</span>
+                        <span class="player-team">NQL</span>
+                        <span class="player-position">MID</span>
+                    </div>
+                    <div class="player-stats">
+                        <p>Avg Pts: <strong>58.9</strong></p>
+                    </div>
+                    <button class="pick-button">Draft</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2025 NRL Fantasy AI</p>
+    </footer>
+
+</body>
+</html>
